@@ -17,7 +17,7 @@ When testing if an object is a string, use the `six` package to cover all string
 import six
 
 my_var = 'abc'
-if isinstance(my_var, six.string_types()):
+if isinstance(my_var, six.string_types):
     # do something
     ...
 ```
