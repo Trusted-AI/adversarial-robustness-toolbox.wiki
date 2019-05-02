@@ -45,4 +45,4 @@ Links:
 - [ART GitHub repository](https://github.com/IBM/adversarial-robustness-toolbox)
 - [FfDL GitHub repository](https://github.com/IBM/FfDL)
 - [FfDL blog](https://developer.ibm.com/open/projects/fabric-for-deep-learning-ffdl/)
-- DLaaS in Watson
+- [DLaaS in Watson](https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/ml_dlaas.html)
