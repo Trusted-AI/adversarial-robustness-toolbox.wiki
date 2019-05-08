@@ -7,6 +7,22 @@ ART uses libfuture to ensure Python 2 and 3 compatibility. The following line sh
 from __future__ import absolute_import, division, print_function, unicode_literals
 ```
 
+### Abstract classes with `ABCMeta`
+Use the following code snippet to ensure the abstract classes work on both Python versions:
+```
+import abc
+import sys
+
+# Ensure compatibility with Python 2 and 3 when using ABCMeta
+if sys.version_info >= (3, 4):
+    ABC = abc.ABC
+else:
+    ABC = abc.ABCMeta(str('ABC'), (), {})
+
+class Abstract(ABC):
+    ...
+```
+
 ### Type checking
 
 Use methods from the family `is*` (e.g. `isinstance`) for type checking instead of calls to `type` and exact type checking.
