@@ -7,4 +7,4 @@ ART provides wrappers for models in Tensorflow, Keras, PyTorch and MXNet (Gluon)
 Currently, ART supports neural network classifiers on images. We are looking into extending it to more general classifiers and other types of data.
 
 ## Supported Python versions
-ART aims to run on Python {>=2.7,>=3.4}. We currently test it for Python 2.7 and 3.5, with Tensorflow {1.5, 1.7, 1.10} and the latest versions of Keras, PyTorch and MXNet. As a consequence, code contributions to ART should be compatible with the mentioned Python versions.
+ART aims to run on Python >=3.4. We currently test it for Python and 3.6, with Tensorflow {1.12, 1.13, 1.14} and the latest versions of Keras, PyTorch and MXNet. As a consequence, code contributions to ART should be compatible with the mentioned Python versions.
