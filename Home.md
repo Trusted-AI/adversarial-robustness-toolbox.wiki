@@ -36,8 +36,6 @@ The details behind the work from IBM research can be found in the research paper
 
 In partnership with IBM’s Center for Open-Source Data and Artificial Intelligence Technologies (CODAIT), IBM Research also recently released [Fabric for Deep Learning (FfDL)](https://github.com/IBM/FfDL) , which provides a consistent way to deploy, train, and visualize deep learning jobs across multiple frameworks like TensorFlow, Caffe, PyTorch, and Keras. With the Adversarial Robustness Toolbox, we are taking this multi-framework support forward.
 
-You can take these libraries and launch attacks on FfDL trained models, or use Deep Learning as a service within Watson Studio.
-
 Links:
 
 - [ART IBM Research paper](https://arxiv.org/abs/1807.01069v3)
