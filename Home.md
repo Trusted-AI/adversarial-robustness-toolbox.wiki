@@ -40,7 +40,7 @@ You can take these libraries and launch attacks on FfDL trained models, or use D
 
 Links:
 
-- [ART IBM research paper](https://arxiv.org/abs/1807.01069v3)
+- [ART IBM Research paper](https://arxiv.org/abs/1807.01069v3)
 - [ART GitHub repository](https://github.com/IBM/adversarial-robustness-toolbox)
 - [FfDL GitHub repository](https://github.com/IBM/FfDL)
 - [FfDL blog](https://developer.ibm.com/open/projects/fabric-for-deep-learning-ffdl/)
