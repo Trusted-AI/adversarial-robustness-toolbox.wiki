@@ -7,4 +7,4 @@ ART provides wrappers for classifier models in Tensorflow, Keras, PyTorch and MX
 ART supports classifier models on any input shape format (e.g. images, tabular data (rows and columns), etc.).
 
 ## Supported Python versions
-ART aims to run on Python 3. We currently test it for Python 3.6, with Tensorflow {1.12, 1.13, 1.14, 2.0} and the latest versions of Keras, PyTorch and MXNet.
+ART is tested for Python 3. We currently test it for Python 3.6, with Tensorflow {1.12, 1.13, 1.14, 2.0} and the latest versions of Keras, PyTorch and MXNet.
