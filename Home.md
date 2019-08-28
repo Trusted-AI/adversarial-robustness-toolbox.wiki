@@ -7,7 +7,6 @@ Researchers, AI developers, and data scientists are getting together to tackle t
 * Do we know where every data item in the training and test sets came from and whether they have been tampered with?
 * Do we know how to filter and transform input to AI systems in a wide enough range of ways to have confidence that the outcome is robust?
 * Do we have ways to test the output of classifiers to ensure they are not brittle?
-* 
 
 ## Announcing the Adversarial Robustness Toolbox
 
