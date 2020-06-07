@@ -6,7 +6,7 @@ Adversarial Robustness Toolbox (ART) is a Python library for Machine Learning Se
 
 <img src="https://github.com/IBM/adversarial-robustness-toolbox/blob/development_maintenance/docs/images/adversarial_threats_art.png" width="350">
 
-## Supported Machine Learning Libraries and Applications
+## Supported Machine Learning Libraries
 * TensorFlow (v1 and v2) (www.tensorflow.org)
 * Keras (www.keras.io)
 * PyTorch (www.pytorch.org)
