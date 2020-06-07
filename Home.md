@@ -6,4 +6,3 @@ The Adversarial Robustness Toolbox (ART) provides tools to investigate and count
 Links:
 
 - [ART IBM Research paper](https://arxiv.org/abs/1807.01069v3)
-- [ART GitHub repository](https://github.com/IBM/adversarial-robustness-toolbox)
