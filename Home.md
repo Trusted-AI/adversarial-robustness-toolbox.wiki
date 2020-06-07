@@ -1,8 +1,3 @@
 **Welcome to the Adversarial Robustness Toolbox**
 
-The Adversarial Robustness Toolbox (ART) provides tools to investigate and counter the threats of adversarial machine learning. It includes attacks, defenses, detectors, poisoning methods, and robustness metrics and verification methods.
-
-
-Links:
-
-- [ART IBM Research paper](https://arxiv.org/abs/1807.01069v3)
+Adversarial Robustness Toolbox (ART) is a Python library for Machine Learning Security. ART provides tools that enable developers and researchers to evaluate, defend, certify and verify Machine Learning models and applications against the adversarial threats of Evasion, Poisoning, Extraction, and Inference. ART supports all popular machine learning frameworks (TensorFlow, Keras, PyTorch, MXNet, scikit-learn, XGBoost, LightGBM, CatBoost, GPy, etc.), all data types (images, tables, audio, video, etc.) and machine learning tasks (classification, object detection, generation, certification, etc.).
