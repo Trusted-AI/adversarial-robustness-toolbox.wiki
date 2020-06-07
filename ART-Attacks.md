@@ -5,7 +5,7 @@
 
 # 1. Evasion Attacks
 * Auto-Attack ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
-*
+
 ## 1.1 White-box
 * Auto Projected Gradient Descent (Auto-PGD) ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 * Shadow Attack ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
@@ -35,10 +35,10 @@
 * Spatial Transformation ([Engstrom et al., 2017](https://arxiv.org/abs/1712.02779))
 * Query-efficient Black-box ([Ilyas et al., 2017](https://arxiv.org/abs/1712.07113))
 * Zeroth Order Optimisation (ZOO) ([Chen et al., 2017](https://arxiv.org/abs/1708.03999))
-* Decision-based/Boundary attack ([Brendel et al., 2018](https://arxiv.org/abs/1712.04248))
+* Decision-based/Boundary Attack ([Brendel et al., 2018](https://arxiv.org/abs/1712.04248))
 
 # 2. Poisoning Attacks
-* Poisoning Attack on SVM ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
+* Poisoning Attack on Support Vector Machines (SVM) ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
 * Backdoor Attack ([Gu, et. al., 2017](https://arxiv.org/abs/1708.06733))
 * Feature Collision Attack ([Shafahi, Huang et. al., 2018](https://arxiv.org/pdf/1804.00792.pdf))
 
