@@ -23,7 +23,7 @@ Using pip:
 pip install .
 ```
 
-Using Docker:
+### Docker:
 * Build the ART docker image: `make build`
 * To enter the ART docker environment run: `make run-bash`
 * To run the Jupyter notebooks from the container run `make run-jupyter` and copy and paste the url generated \
