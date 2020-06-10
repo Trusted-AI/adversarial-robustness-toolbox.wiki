@@ -32,14 +32,14 @@ to connect to that container.
 #### Running ART Unit tests
 ART provides unit tests that can be ran within the ART environment. The first time the tests are ran,
  ART will download the necessary datasets so it might take a while to do so.
-* Note: If you wish to run the unit tests using the Tensorflow 1 environment simply comment out the tensorflow 2 \
-packages within either the `test_requirements.txt` or `Dockerfile` as needed
+* Note: If you wish to run the unit tests using the TensorFlow 1 environment simply comment out the TensorFlow 2 \
+packages within either the `requirements.txt` or `Dockerfile` as needed
 
 Use the following commands to run the tests:
 
 Using pip:
 ```bash
-pip install -r test_requirements.txt
+pip install -r requirements.txt
 bash run_tests.sh
 ```
 
