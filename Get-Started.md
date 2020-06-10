@@ -29,7 +29,7 @@ pip install .
 * To run the Jupyter notebooks from the container run `make run-jupyter` and copy and paste the url generated \
 to connect to that container.  
 
-#### Running ART Unit tests
+### ART Unit tests
 ART provides unit tests that can be ran within the ART environment. The first time the tests are ran,
  ART will download the necessary datasets so it might take a while to do so.
 * Note: If you wish to run the unit tests using the TensorFlow 1 environment simply comment out the TensorFlow 2 \
