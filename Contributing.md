@@ -1,6 +1,6 @@
 ## Contributing to ART
 
-See [CONTRIBUTING.md](CONTRIBUTING.md)
+See [CONTRIBUTING.md](https://github.com/IBM/adversarial-robustness-toolbox/blob/master/CONTRIBUTING.md)
 
 ## Citing ART
 
