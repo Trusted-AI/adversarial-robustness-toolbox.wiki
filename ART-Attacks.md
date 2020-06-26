@@ -10,6 +10,7 @@
 * Auto Projected Gradient Descent (Auto-PGD) ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 * Shadow Attack ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
 * Wasserstein Attack([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
+* Simple Black-box Adversarial (SimBA) ([Guo et al., 2019](https://arxiv.org/abs/1905.07121))
 * High Confidence Low Uncertainty ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
 * Iterative Frame Saliency ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
 * DPatch ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4))
