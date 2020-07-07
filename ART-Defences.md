@@ -30,7 +30,7 @@
 # 3. Trainer
 * General Adversarial Training ([Szegedy et al., 2013](http://arxiv.org/abs/1312.6199))
 * Madry's Protocol ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
-* Fast Is Better Than Free([Wong et al., 2020](https://arxiv.org/abs/2001.03994))
+* Fast Is Better Than Free ([Wong et al., 2020](https://arxiv.org/abs/2001.03994))
 
 # 4. Transformer
 * Defensive Distillation ([Papernot et al., 2015](https://arxiv.org/abs/1511.04508))
