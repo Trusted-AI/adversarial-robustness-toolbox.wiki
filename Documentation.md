@@ -125,7 +125,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  specific to be skipped for specific mlFramework values. Valid values are ("tensorflow" "keras" "pytorch" "scikitlearn")
  
  * DEPRECATED `@pytest.mark.only_with_platform("keras")`: This marker is deprecated and should only be used for legacy tests that 
- are as yet framework agnostic. 
+ are not yet framework agnostic. 
  
  
  
