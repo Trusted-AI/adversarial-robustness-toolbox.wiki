@@ -54,7 +54,7 @@ def test_myTest(get_default_mnist_subset, get_image_classifier_list):
 
 * **get_default_mnist_subset:** The test avails of the `get_default_mnist_subset` fixture which takes care of retrieving 
 the Mnist dataset, shaped correctly for whatever framework this test will be run with. The Pytorch and Tensorflow 
-frameworks for example expect different image channel ordering. This fixtures takes care of providing the test with the
+frameworks for example expect different image channel orderings. This fixtures takes care of providing the test with the
 channel ordering corresponding to the framework being used.  
 
 * **get_image_classifier_list:** The `get_image_classifier_list` is used quite extensibly within the tests and creates
