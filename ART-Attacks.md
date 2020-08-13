@@ -1,5 +1,5 @@
 1. [Evasion](#1-evasion-attacks)
-2. [Poisoning](#2-#poisoning-attacks)
+2. [Poisoning](#2-poisoning-attacks)
 3. [Extraction](#3-extraction-attacks)
 4. [Inference](#4-inference-attacks)
 
