@@ -24,7 +24,7 @@ FYI, this will push all tags to remote.
 
 7. Package ART
   * The easiest is to use `twine` (`pip install twine`)
-  * Make a fresh clone of the repository (`git clone git@github.com:IBM/adversarial-robustness-toolbox.git`)
+  * Make a fresh clone of the repository (`git clone git@github.com:Trusted-AI/adversarial-robustness-toolbox.git`)
   * Delete or manage the content of the `dist/` folder so you do not package anything extra accidentally.
   * You can now prepare the package:
 ```
