@@ -14,6 +14,9 @@
   Auto Projected Gradient Descent attacks classification and optimizes its attack strength by adapting the step size across iterations depending on the overall attack budget and progress of the optimisations. After adapting its steps size Auto-Attack restarts from the best example found so far.
 
 * Shadow Attack ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
+
+  Shadow Attack causes certifiably robust networks to misclassify an image and produce "spoofed" certificates of robustness by applying large but naturally looking perturbations. 
+
 * Wasserstein Attack ([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
 * Targeted Universal Adversarial Perturbations ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
 * High Confidence Low Uncertainty ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
