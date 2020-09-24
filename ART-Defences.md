@@ -16,6 +16,8 @@
 * Gaussian Data Augmentation ([Zantedeschi et al., 2017](https://arxiv.org/abs/1707.06728))
 * Feature Squeezing ([Xu et al., 2017](http://arxiv.org/abs/1704.01155))
 * Spatial Smoothing ([Xu et al., 2017](http://arxiv.org/abs/1704.01155))
+  * Spatial Smoothing PyTorch
+  * Spatial Smoothing TensorFlow v2
 * JPEG Compression ([Dziugaite et al., 2016](https://arxiv.org/abs/1608.00853))
 * Label Smoothing ([Warde-Farley and Goodfellow, 2016](https://pdfs.semanticscholar.org/b5ec/486044c6218dd41b17d8bba502b32a12b91a.pdf))
 * Virtual adversarial training ([Miyato et al., 2015](https://arxiv.org/abs/1507.00677))
