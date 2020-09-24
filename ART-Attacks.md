@@ -56,5 +56,9 @@
 * Attribute Inference White-Box Lifestyle DecisionTree ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
 * Attribute Inference White-Box DecisionTree ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
 
-## 4.2 Model Inversion
+## 4.2 Membership Inference
+* Membership Inference Black-Box
+* Membership Inference Black-Box Rule-Based
+
+## 4.3 Model Inversion
 * MIFace ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
