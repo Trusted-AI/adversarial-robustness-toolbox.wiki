@@ -6,6 +6,8 @@
 # 1. Evasion Attacks
 * Auto-Attack ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 
+  Auto-Attack runs one or more evasion attacks, defaults or provided by the user against a classification attack. Auto-Attack optimises the attack strength by only attacking correctly classified samples and it runs untargeted version of each attack followed by targeted versions against each possible target label.
+
 ## 1.1 White-box
 * Auto Projected Gradient Descent (Auto-PGD) ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 * Shadow Attack ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
