@@ -33,7 +33,12 @@
 * Fast Is Better Than Free ([Wong et al., 2020](https://arxiv.org/abs/2001.03994))
 
 # 4. Transformer
+
+## 4.1 Evasion
 * Defensive Distillation ([Papernot et al., 2015](https://arxiv.org/abs/1511.04508))
+
+## 4.2 Poisoning
+* Neural Cleanse ([Wang et al., 2019](http://people.cs.uchicago.edu/~ravenben/publications/abstracts/backdoor-sp19.html))
 
 # 5. Detector
 
