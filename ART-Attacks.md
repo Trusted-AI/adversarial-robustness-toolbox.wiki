@@ -9,7 +9,7 @@
 ## 1.1 White-box
 * Auto Projected Gradient Descent (Auto-PGD) ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 * Shadow Attack ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
-* Wasserstein Attack([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
+* Wasserstein Attack ([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
 * Targeted Universal Adversarial Perturbations ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
 * High Confidence Low Uncertainty ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
 * Iterative Frame Saliency ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
