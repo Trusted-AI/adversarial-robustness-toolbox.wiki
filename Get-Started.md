@@ -49,12 +49,12 @@ Using Docker:
 
 ## Getting Started with ART
 
-Examples of using ART can be found in `examples` and [examples/README.md](examples/README.md) provides an overview and 
+Examples of using ART can be found in `examples` and [examples/README.md](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/examples/README.md) provides an overview and 
 additional information. It contains a minimal example for each machine learning framework. All examples can be run with
 the following command:
 ```bash
 python examples/<example_name>.py
 ```
 
-More detailed examples and tutorials are located in `notebooks` and [notebooks/README.md](notebooks/README.md) provides 
+More detailed examples and tutorials are located in `notebooks` and [notebooks/README.md](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/notebooks/README.md) provides 
 and overview and more information. 
