@@ -107,7 +107,7 @@ In order to keep ART tests maintainable over time, it is essential we use standa
  1. Before creating a pytest fixture, please ensure a similar one hasn't yet been created for another test (these can be found in all the `conftest.py` files within the project). 
  2. If a similar fixture already exists, please refrain from creating a similar fixture. Instead either a) try to alter your test to use that existing fixture, or b) improve the existing fixture to take into account your new use case. 
  3. If you feel there is really a need to create a new fixture, this fixture should be placed in a `conftest.py` file located in the directory where the test file using it is located. 
- 4. Please do not hesitate to contact the project owners before creating a new fixture. 
+ 4. If creating a new fixture please reach out to the project owners so that we can add it to this documentation.
 
 ### 3.3 Reducing test code duplication
  1. An ART-wide random generator master seed is already set within the project root `conftest.py` file. Hence 
