@@ -95,7 +95,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  * `image_data_generator`: provides the mnist dataset as a data generator
  * `mnist_shape`: provides the shape of the mnist dataset based on where the channel is positioned
 
-* **Component fixtures:**
+## 3.2 **Component fixtures:**
  * `get_image_classifier_list`: provides a list of image classifiers corresponding to the framework the test is being run with
  In most cases only 1 classifier is returned, however for frameworks such as `scikitlearn` multiple classifiers are 
  returned
@@ -107,7 +107,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  * `get_image_classifier_list_for_attack`: provides a list of image classifiers for the framework the test is being run with
  usable to perform a specific attack 
  
-* **Test Util fixtures:**
+## 3.3 **Test Util fixtures:**
  * `create_test_dir`: creates a temporary test directory
  * `create_test_image`: provides a test image
  * `store_expected_values`: stores any large value needed for a test in a json file. The `expected_values` can be use 
@@ -117,7 +117,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  run with or not.
 
 
-* **ART markers:**
+## 3.4  **ART markers:**
  * `@pytest.mark.framework_agnostic`: indicates that, although the test can be run successfully in any framework, it 
  does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all
   frameworks, only one random framework will suffice. 
