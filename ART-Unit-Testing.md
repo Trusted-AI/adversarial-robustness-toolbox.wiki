@@ -75,27 +75,30 @@ needed will not have been implemented yet for a given framework. In order to gra
 tests should be contained within a `try/except` clause with a `art_warning` should be created. This will produces a 
 report after the testing completes listing the components implementations currently missing for a given framework. 
  
+
+## 3. ART Test Conventions
+
 Finally, in addition to using fixtures, the following conventions are used across ART tests:
 
-* Test files and tests themselves should not contain any reference to specific frameworks.
-* Any framework specific test code (eg: `if framework == "tensorflow": do this`) should be
+ 1. Test files and tests themselves should not contain any reference to specific frameworks.
+ 2. Any framework specific test code (eg: `if framework == "tensorflow": do this`) should be
  placed in the relevant `conftest.py` file
 * An ART test framework general random generator seed is already set within the project root `conftest.py` file. Hence 
 there is no need to add such seeds within test code.  
 
 
-## 3. Common useful ART fixtures and markers to be aware of 
+## 4. Common useful ART fixtures and markers to be aware of 
 Here is a list of most common ART fixtures available when writing tests. They can be found in any of the pytest 
 `conftest.py` files within the project
 
-## 3.1 **Dataset fixtures:**
+## 4.1 **Dataset fixtures:**
  * `get_mnist_dataset`: provides the mnist dataset with the image channel ordered for the relevant framework being used
  * `get_iris_dataset`: provides the iris dataset with the image channel ordered for the relevant framework being used
  * `get_default_mnist_subset`: provides a smaller mnist dataset
  * `image_data_generator`: provides the mnist dataset as a data generator
  * `mnist_shape`: provides the shape of the mnist dataset based on where the channel is positioned
 
-## 3.2 **Component fixtures:**
+## 4.2 **Component fixtures:**
  * `get_image_classifier_list`: provides a list of image classifiers corresponding to the framework the test is being run with
  In most cases only 1 classifier is returned, however for frameworks such as `scikitlearn` multiple classifiers are 
  returned
@@ -107,7 +110,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  * `get_image_classifier_list_for_attack`: provides a list of image classifiers for the framework the test is being run with
  usable to perform a specific attack 
  
-## 3.3 **Test Util fixtures:**
+## 4.3 **Test Util fixtures:**
  * `create_test_dir`: creates a temporary test directory
  * `create_test_image`: provides a test image
  * `store_expected_values`: stores any large value needed for a test in a json file. The `expected_values` can be use 
@@ -117,7 +120,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  run with or not.
 
 
-## 3.4  **ART markers:**
+## 4.4  **ART markers:**
  * `@pytest.mark.framework_agnostic`: indicates that, although the test can be run successfully in any framework, it 
  does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all
   frameworks, only one random framework will suffice. 
@@ -129,7 +132,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  
  
  
-## 4. Testing code with Expected Values
+## 5. Testing code with Expected Values
 At times, tests require to assert that a given component produces an expected value. Such expected values can at times 
 be numerous and consist of very large arrays which make the test code unnecessary convoluted and much harder to read. 
 ART provides two helper fixtures which cache any expected values required and thus makes your test code much more 
