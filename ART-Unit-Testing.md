@@ -32,6 +32,7 @@ The `mlFramework` argument can be used with the following frameworks (`tensorflo
 In order to achieve framework agnosticity, ART provides a few pytest fixtures which hide any framework specific concerns
 of the test code within the pytest `conftest.py` files. This makes writing tests for ART much easier and cleaner. 
 A list of all relevant ART fixtures can be found below. 
+
 As a general rule, tests should only implement the test logic regardless of the framework being used. Any framework 
 specific code should be hidden and placed within the relevant pytest `conftest.py` files. 
 
