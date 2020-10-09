@@ -86,7 +86,7 @@ Finally, in addition to using fixtures, the following conventions are used acros
  3. An ART-wide **random generator master seed** is already set within the project root `conftest.py` file. Hence 
 there is no need to add such `master_seed(1234)` seeds within test code.
  4. In order to increase test code readability, please refrain from hardcoding `np.asarray()`'s within the test code. Instead please use the `store_expected_values` and `expected_values` fixtures for that purpose (see section below)
- 5. In order to keep each test's framework specific limitations (if any) please do not place tests within a test class. 
+ 5. In order to keep each test's framework specific limitations (if any) please do not place tests within a test class. In other terms the following pattern
 ```
 class TestMyNewFeature:
    def test_feature1(self, param1):
@@ -94,6 +94,7 @@ class TestMyNewFeature:
    def test_feature2(self, param1):
      pass
 ```
+should be replaced by the following
 ```
 
 def test_feature1(self, param1):
@@ -101,9 +102,15 @@ def test_feature1(self, param1):
 def test_feature2(self, param1):
    pass
 ```
+## 3.1 New Fixtures
+In order to keep ART tests maintainable over time, it is essential we use standardised fixtures across all tests. Hence whenever a new fixture is considered, please follow these guidelines:
+ 1. Before creating a pytest fixture, please ensure a similar one hasn't yet been created for another test (these can be found in all the `conftest.py` files within the project). 
+ 2. If a similar fixture already exists, please refrain from creating a similar fixture. Instead either a) try to alter your test to use that existing fixture, or b) improve the existing fixture to taken into account your new use case. 
+ 3. If you feel there is really a need to create a new fixture, this fixture should be placed in a `conftest.py` file located in the directory where the test file using it is located. 
+ 4. Please do not hesitate to contact the project owners before creating a new fixture. 
 
 ## 3.1 Reducing test code duplication
- 1. Before creating a pytest fixture, please ensure a similar one hasn't yet been created for another test (these can be found in all the `conftest.py` files). If a similar one already exists, please refrain from creating a similar fixture. Instead try to alter your test to use that existing fixture. If you feel there is really a need to create a new fixture, don't hesitate to contact the project owners. This is to ensure we use standardised fixtures across tests and keep the code base maintainable over time.
+ 1. Before creating a pytest fixture, please ensure a similar one hasn't yet been created for another test (these can be found in all the `conftest.py` files). If a similar one already exists, please refrain from creating a similar fixture. Instead either a) try to alter your test to use that existing fixture, or b) improve the existing fixture to taken into account your new use case. If you feel there is really a need to create a new fixture, don't hesitate to contact the project owners before doing so. This is to ensure we use standardised fixtures across all tests and keep the code base maintainable over time.
  1. If the same test needs to be ran for multiple combinations of parameters, please do not create loops for each parameter combination. Instead please use the standard pytest `@pytest.mark.parametrize` parameterization(eg: [test_deeplearning_common.py::test_loss_functions()](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_common.py) ) 
  2. If test code is repeated across tests, please instead encapsulate this repeated code in a method named `back_end_<testing_this>` and call this method in each test (eg: [test_membership_inference.py::backend_check_accuracy()](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/attacks/inference/test_membership_inference.py))
 
