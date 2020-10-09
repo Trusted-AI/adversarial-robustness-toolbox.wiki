@@ -24,7 +24,7 @@ command line argument `mlFramework` can be specified along with the relevant fra
 pytest -q tests/estimators/classification/test_common_deeplearning.py --mlFramework=pytorch
 ```
 
-The `mlFramework` argument can be used with the following frameworks (`tensorflow`, `keras`, `pytorch`, `mxnet`
+The `mlFramework` argument can be used with the following frameworks (`tensorflow`, `keras`, `keras_tf`, `pytorch`, `mxnet`
  and `scikitlearn`). If no framework is provided, ART will run the tests with a default framework of its choice.
 
 ## 2. Writing Framework Agnostic Tests
