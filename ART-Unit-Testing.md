@@ -80,10 +80,10 @@ report after the testing completes listing the components implementations curren
 
 Finally, in addition to using fixtures, the following conventions are used across ART tests:
 
- 1. Test files and tests themselves should not contain any reference to specific frameworks.
+ 1. Test files names and test names themselves should not contain any reference to specific frameworks.
  2. Any framework specific test code (eg: `if framework == "tensorflow": do this`) should be
  placed in the relevant `conftest.py` file
- 3. An ART-wid random generator master seed is already set within the project root `conftest.py` file. Hence 
+ 3. An ART-wide random generator master seed is already set within the project root `conftest.py` file. Hence 
 there is no need to add such `master_seed(1234)` seeds within test code.  
 
 
