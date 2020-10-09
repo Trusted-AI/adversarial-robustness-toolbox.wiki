@@ -83,7 +83,7 @@ Finally, in addition to using fixtures, the following conventions are used acros
 ### 3.1 Tests Framework Independence
  1. Test files names and test names themselves should not contain any reference to specific frameworks. For instance, tests named `test_feature_pytorch` should be renamed to `test_feature`
  2. As a rule of thumb, any framework specific test code (eg: `if framework == "tensorflow": do this`) should be placed in a relevant fixture in the appropriate `conftest.py` file (see below).
- 3. In order to keep each test's framework specific limitations (if any) please do not place tests within a test class. In other terms the following pattern
+ 3. In order to keep each test's framework specific limitations (if any) please do not place tests within a test class. In other words the following pattern
 ```
 class TestMyNewFeature:
    def test_feature1(self, param1):
