@@ -120,24 +120,18 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 | :------------- | :---------- | 
 |  `framework` | returns the name framework type this test is current running with | 
 |  `create_test_dir` | creates a temporary test directory | 
-|  `store_expected_values` | stores any large value needed for a test in a json file. The `expected_values` can be use 
- thereafter to retrieves these values | 
+|  `store_expected_values` | stores any large value needed for a test in a json file. The `expected_values` can be use thereafter to retrieves these values | 
 |  `expected_values` | Retrieves values expected for a given test, previously stored using the `store_expected_values`. This fixture identifies whether a value needed for this test should take into account what framework the tests is being run with or not. | 
 
 
 ## 4.4  **ART markers:**
-skip_travis
- * `@pytest.mark.framework_agnostic`: indicates that, although the test can be run successfully in any framework, it 
- does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all
-  frameworks, only one random framework will suffice. 
- * `@pytest.mark.skipMlFramework("tensorflow","scikitlearn")`: indicates that a test currently fails when ran using a 
- specific to be skipped for specific mlFramework values. Valid values are ("tensorflow" "keras" "pytorch" "scikitlearn")
- 
- * DEPRECATED `@pytest.mark.only_with_platform("keras")`: This marker is deprecated and should only be used for legacy tests that 
- are not yet framework agnostic. 
- 
- 
- 
+| Fixture Name | Purpose | 
+| :------------- | :---------- | 
+| `@pytest.mark.framework_agnostic` | indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework will suffice.   | 
+| `@pytest.mark.skipMlFramework("tensorflow","scikitlearn")` | indicates that a test currently fails when ran using a   specific to be skipped for specific mlFramework values. Valid values are ("tensorflow" "keras" "pytorch" "scikitlearn") | 
+| `@pytest.mark.skip_travis()` | indicates | 
+| DEPRECATED `@pytest.mark.only_with_platform("keras")` | This marker is deprecated and should only be used for legacy tests that are not yet framework agnostic.  | 
+
 ## 5. Testing code with Expected Values
 At times, tests require to assert that a given component produces an expected value. Such expected values can at times 
 be numerous and consist of very large arrays which make the test code unnecessary convoluted and much harder to read. 
