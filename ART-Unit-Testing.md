@@ -12,7 +12,7 @@ found [here](https://docs.pytest.org/en/stable/fixture.html).
 
 The followings are good example ART tests that can be used as templates:
 * [test_fast_gradient](https://github.com/IBM/adversarial-robustness-toolbox/blob/main/tests/attacks/evasion/test_fast_gradient.py)
-* `tests/estimators/classification/test_common_deeplearning.py`
+* [test_common_deeplearning.py](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_common.py)
 
 
 ## 1. Running a test with a specific framework 
