@@ -88,7 +88,7 @@ there is no need to add such seeds within test code.
 Here is a list of most common ART fixtures available when writing tests. They can be found in any of the pytest 
 `conftest.py` files within the project
 
-* **Dataset fixtures:**
+## 3.1 **Dataset fixtures:**
  * `get_mnist_dataset`: provides the mnist dataset with the image channel ordered for the relevant framework being used
  * `get_iris_dataset`: provides the iris dataset with the image channel ordered for the relevant framework being used
  * `get_default_mnist_subset`: provides a smaller mnist dataset
