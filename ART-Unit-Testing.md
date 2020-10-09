@@ -80,11 +80,32 @@ report after the testing completes listing the components implementations curren
 
 Finally, in addition to using fixtures, the following conventions are used across ART tests:
 
- 1. Test files names and test names themselves should not contain any reference to specific frameworks.
+ 1. Test files names and test names themselves should not contain any reference to specific frameworks. For instance, tests named `test_feature_pytorch` should be renamed to `test_feature`
  2. Any framework specific test code (eg: `if framework == "tensorflow": do this`) should be
  placed in the relevant `conftest.py` file
- 3. An ART-wide random generator master seed is already set within the project root `conftest.py` file. Hence 
-there is no need to add such `master_seed(1234)` seeds within test code.  
+ 3. An ART-wide **random generator master seed** is already set within the project root `conftest.py` file. Hence 
+there is no need to add such `master_seed(1234)` seeds within test code.
+ 4. In order to increase test code readability, please refrain from hardcoding `np.asarray()`'s within the test code. Instead please use the `store_expected_values` and `expected_values` fixtures for that purpose (see section below)
+ 5. In order to keep each test's framework specific limitations (if any) please do not place tests within a test class. 
+```
+class TestMyNewFeature:
+   def test_feature1(self, param1):
+     pass
+   def test_feature2(self, param1):
+     pass
+```
+```
+
+def test_feature1(self, param1):
+   pass
+def test_feature2(self, param1):
+   pass
+```
+
+## 3.1 Reducing test code duplication
+ 1. Before creating a pytest fixture, please ensure a similar one hasn't yet been created for another test (these can be found in all the `conftest.py` files). If a similar one already exists, please refrain from creating a similar fixture. Instead try to alter your test to use that existing fixture. If you feel there is really a need to create a new fixture, don't hesitate to contact the project owners. This is to ensure we use standardised fixtures across tests and keep the code base maintainable over time.
+ 1. If the same test needs to be ran for multiple combinations of parameters, please do not create loops for each parameter combination. Instead please use the standard pytest `@pytest.mark.parametrize` parameterization(eg: [test_deeplearning_common.py::test_loss_functions()](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_common.py) ) 
+ 2. If test code is repeated across tests, please instead encapsulate this repeated code in a method named `back_end_<testing_this>` and call this method in each test (eg: [test_membership_inference.py::backend_check_accuracy()](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/attacks/inference/test_membership_inference.py))
 
 
 ## 4. Common useful ART fixtures and markers to be aware of 
@@ -129,8 +150,8 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 | :------------- | :---------- | 
 | `@pytest.mark.framework_agnostic` | indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework will suffice.   | 
 | `@pytest.mark.skipMlFramework("tensorflow","scikitlearn", etc...)` | indicates that a test currently fails when ran using a   specific to be skipped for specific mlFramework values. Valid values are: `"tensorflow1"`, `"tensorflow2"`, `"keras"`, `"kerastf"`, `"pytorch"`, `"mxnet"`, `"scikitlearn"`, as well as `"tensorflow"` (shorthand for `"tensorflow1"`, `"tensorflow2"`) `"dl_frameworks"` (shorthand for `"tensorflow"`, `"keras"`, `"kerastf"`, `"pytorch"`, `"mxnet"`), `"non_dl_frameworks"` (shorthand for `"scikitlearn"`)| 
-| `@pytest.mark.skip_travis()` | indicates | 
-| DEPRECATED `@pytest.mark.only_with_platform("keras")` | This marker is deprecated and should only be used for legacy tests that are not yet framework agnostic.  | 
+| `@pytest.mark.skip_travis()` | to be used in exceptional circumstances. This indicates that this test should be ignored by Travis| 
+| DEPRECATED `@pytest.mark.only_with_platform("keras")` | This marker is deprecated and should only be used for legacy tests that are not yet framework agnostic. Instead use `@pytest.mark.skipMlFramework` | 
 
 ## 5. Testing code with Expected Values
 At times, tests require to assert that a given component produces an expected value. Such expected values can at times 
