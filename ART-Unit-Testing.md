@@ -66,7 +66,7 @@ component does not exist yet, the test will fail gracefully and simply output a 
 It indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework 
 specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework
 will suffice. ART will thus run this test with a random framework. While most tests will fit this category, a few 
-exceptions will eventually occur. Tests located in [test_deeplearning_specific.p](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_specific.py) for example
+exceptions will eventually occur. Tests located in [test_common_deeplearning.py](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_common.py) for example
 must always be run with all the frameworks since they check whether each framework specific implementations of ART 
 classifiers produce the exact same outputs.
 
