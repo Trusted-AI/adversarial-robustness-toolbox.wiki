@@ -93,7 +93,6 @@ class TestMyNewFeature:
 ```
 should be replaced by the following
 ```
-
 def test_feature1(self, param1):
    pass
 def test_feature2(self, param1):
