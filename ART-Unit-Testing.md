@@ -128,7 +128,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 | Fixture Name | Purpose | 
 | :------------- | :---------- | 
 | `@pytest.mark.framework_agnostic` | indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework will suffice.   | 
-| `@pytest.mark.skipMlFramework("tensorflow","scikitlearn")` | indicates that a test currently fails when ran using a   specific to be skipped for specific mlFramework values. Valid values are: "tensorflow1", "tensorflow2", "keras", "kerastf", "pytorch", "mxnet", "scikitlearn", as well as "tensorflow" (shorthand for "tensorflow1", "tensorflow2") "dl_frameworks" (shorthand for "tensorflow", "keras", "kerastf", "pytorch", "mxnet"), "non_dl_frameworks" (shorthand for "scikitlearn")| 
+| `@pytest.mark.skipMlFramework("tensorflow","scikitlearn")` | indicates that a test currently fails when ran using a   specific to be skipped for specific mlFramework values. Valid values are: `"tensorflow1"`, `"tensorflow2"`, `"keras"`, `"kerastf"`, `"pytorch"`, `"mxnet"`, `"scikitlearn"`, as well as `"tensorflow"` (shorthand for `"tensorflow1"`, `"tensorflow2"`) `"dl_frameworks"` (shorthand for `"tensorflow"`, `"keras"`, `"kerastf"`, `"pytorch"`, `"mxnet"`), `"non_dl_frameworks"` (shorthand for `"scikitlearn"`)| 
 | `@pytest.mark.skip_travis()` | indicates | 
 | DEPRECATED `@pytest.mark.only_with_platform("keras")` | This marker is deprecated and should only be used for legacy tests that are not yet framework agnostic.  | 
 
