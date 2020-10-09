@@ -92,6 +92,11 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 `conftest.py` files within the project
 
 ## 4.1 **Dataset fixtures:**
+| Column 1       | Column 2     | Column 3     |
+| :------------- | :----------: | -----------: |
+|  `get_mnist_dataset` | provides the mnist dataset with the image channel ordered for the relevant framework being used   | And Again    |
+| You Can Also   | Put Pipes In | Like this \| |
+
  * `get_mnist_dataset`: provides the mnist dataset with the image channel ordered for the relevant framework being used
  * `get_iris_dataset`: provides the iris dataset with the image channel ordered for the relevant framework being used
  * `get_default_mnist_subset`: provides a smaller mnist dataset
