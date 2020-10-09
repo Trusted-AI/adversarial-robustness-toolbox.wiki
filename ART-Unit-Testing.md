@@ -115,14 +115,14 @@ Here is a list of most common ART fixtures available when writing tests. They ca
  
  
 ## 4.3 **Test Util fixtures:**
-framework
- * `create_test_dir`: creates a temporary test directory
- * `create_test_image`: provides a test image
- * `store_expected_values`: stores any large value needed for a test in a json file. The `expected_values` can be use 
- thereafter to retrieves these values
- * `expected_values`: Retrieves values expected for a given test, previously stored using the `store_expected_values`. 
- This fixture identifies whether a value needed for this test should take into account what framework the tests is being
- run with or not.
+
+| Fixture Name | Purpose | 
+| :------------- | :---------- | 
+|  `framework` | returns the name framework type this test is current running with | 
+|  `create_test_dir` | creates a temporary test directory | 
+|  `store_expected_values` | stores any large value needed for a test in a json file. The `expected_values` can be use 
+ thereafter to retrieves these values | 
+|  `expected_values` | Retrieves values expected for a given test, previously stored using the `store_expected_values`. This fixture identifies whether a value needed for this test should take into account what framework the tests is being run with or not. | 
 
 
 ## 4.4  **ART markers:**
