@@ -78,7 +78,7 @@ report after the testing completes listing the components implementations curren
 
 ## 3. ART Test Conventions
 
-Finally, in addition to using fixtures, the following conventions are used across ART tests:
+In addition to using fixtures, the following conventions are used across ART tests.
 
 ### 3.1 Tests Framework Independence
  1. Test files names and test names themselves should not contain any reference to specific frameworks. For instance, tests named `test_feature_pytorch` should be renamed to `test_feature`
