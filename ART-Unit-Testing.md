@@ -93,31 +93,30 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 
 ## 4.1 **Dataset fixtures:**
 | Fixture Name | Purpose | 
-| :-------------: | :---------- | 
-|  `get_mnist_dataset` | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
+| :------------- | :---------- | 
+| `get_mnist_dataset` | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
 | `get_mnist_dataset`   | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
 | `get_iris_dataset`   | provides the iris dataset with the image channel ordered for the relevant framework being used | 
 | `get_default_mnist_subset`   | provides a smaller mnist dataset | 
 | `image_data_generator`   | provides the mnist dataset as a data generator | 
 | `mnist_shape` | provides the shape of the mnist dataset based on where the channel is positioned | 
-
+| `image_iterator` | returns an image iterator specific to framework the test is being run with|
+| `image_data_generator` | returns an image data generator specific to framework the test is being run with|
+| `create_test_image` | creates a default test image |
 
 ## 4.2 **Component fixtures:**
 | Fixture Name | Purpose | 
-| :-------------: | :---------- | 
-|  `get_image_classifier_list` | provides a list of image classifiers corresponding to the framework the test is being run with
- In most cases only 1 classifier is returned, however for frameworks such as `scikitlearn` multiple classifiers are 
- returned | 
-|  `get_tabular_classifier_list` | provides a list of tabular classifiers corresponding to the framework the test is being run with
- In most cases only 1 classifier is returned, however for frameworks such as `scikitlearn` multiple classifiers are 
- returned | 
-|  `get_image_classifier_list_defended` | provides a defended version of the classifiers returned by 
- `get_image_classifier_list` | 
-|  `get_image_classifier_list_for_attack` | provides a list of image classifiers for the framework the test is being run with
+| :------------- | :---------- | 
+|  `image_dl_estimator` | provides an image deep learning estimator corresponding to the framework the test is being run with | 
+|  `tabular_dl_estimator` | provides a tabular deep learning estimator corresponding to the framework the test is being run with | 
+|  `image_dl_estimator_defended` | provides a defended version of the estimator returned by `image_dl_estimator` | 
+|  `image_dl_estimator_for_attack` | provides an image deep learning estimator for the framework the test is being run with
+| `decision_tree_estimator` | return a decision tree estimator specific to framework the test is being run with|
  usable to perform a specific attack | 
  
  
 ## 4.3 **Test Util fixtures:**
+framework
  * `create_test_dir`: creates a temporary test directory
  * `create_test_image`: provides a test image
  * `store_expected_values`: stores any large value needed for a test in a json file. The `expected_values` can be use 
@@ -128,6 +127,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 
 
 ## 4.4  **ART markers:**
+skip_travis
  * `@pytest.mark.framework_agnostic`: indicates that, although the test can be run successfully in any framework, it 
  does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all
   frameworks, only one random framework will suffice. 
