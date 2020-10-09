@@ -92,28 +92,30 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 `conftest.py` files within the project
 
 ## 4.1 **Dataset fixtures:**
-| Column 1       | Column 2     | 
+| Fixture Name | Purpose | 
 | :-------------: | :---------- | 
 |  `get_mnist_dataset` | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
-| You Can Also   | Put Pipes In | 
+| `get_mnist_dataset`   | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
+| `get_iris_dataset`   | provides the iris dataset with the image channel ordered for the relevant framework being used | 
+| `get_default_mnist_subset`   | provides a smaller mnist dataset | 
+| `image_data_generator`   | provides the mnist dataset as a data generator | 
+| `mnist_shape` | provides the shape of the mnist dataset based on where the channel is positioned | 
 
- * `get_mnist_dataset`: provides the mnist dataset with the image channel ordered for the relevant framework being used
- * `get_iris_dataset`: provides the iris dataset with the image channel ordered for the relevant framework being used
- * `get_default_mnist_subset`: provides a smaller mnist dataset
- * `image_data_generator`: provides the mnist dataset as a data generator
- * `mnist_shape`: provides the shape of the mnist dataset based on where the channel is positioned
 
 ## 4.2 **Component fixtures:**
- * `get_image_classifier_list`: provides a list of image classifiers corresponding to the framework the test is being run with
+| Fixture Name | Purpose | 
+| :-------------: | :---------- | 
+|  `get_image_classifier_list` | provides a list of image classifiers corresponding to the framework the test is being run with
  In most cases only 1 classifier is returned, however for frameworks such as `scikitlearn` multiple classifiers are 
- returned
- * `get_tabular_classifier_list`: provides a list of tabular classifiers corresponding to the framework the test is being run with
+ returned | 
+|  `get_tabular_classifier_list` | provides a list of tabular classifiers corresponding to the framework the test is being run with
  In most cases only 1 classifier is returned, however for frameworks such as `scikitlearn` multiple classifiers are 
- returned
- * `get_image_classifier_list_defended`: provides a defended version of the classifiers returned by 
- `get_image_classifier_list`
- * `get_image_classifier_list_for_attack`: provides a list of image classifiers for the framework the test is being run with
- usable to perform a specific attack 
+ returned | 
+|  `get_image_classifier_list_defended` | provides a defended version of the classifiers returned by 
+ `get_image_classifier_list` | 
+|  `get_image_classifier_list_for_attack` | provides a list of image classifiers for the framework the test is being run with
+ usable to perform a specific attack | 
+ 
  
 ## 4.3 **Test Util fixtures:**
  * `create_test_dir`: creates a temporary test directory
