@@ -105,7 +105,7 @@ def test_feature2(self, param1):
 ### 3.2 New Fixtures
 In order to keep ART tests maintainable over time, it is essential we use standardised fixtures across all tests. Hence whenever a new fixture is considered, please follow these guidelines:
  1. Before creating a pytest fixture, please ensure a similar one hasn't yet been created for another test (these can be found in all the `conftest.py` files within the project). 
- 2. If a similar fixture already exists, please refrain from creating a similar fixture. Instead either a) try to alter your test to use that existing fixture, or b) improve the existing fixture to taken into account your new use case. 
+ 2. If a similar fixture already exists, please refrain from creating a similar fixture. Instead either a) try to alter your test to use that existing fixture, or b) improve the existing fixture to take into account your new use case. 
  3. If you feel there is really a need to create a new fixture, this fixture should be placed in a `conftest.py` file located in the directory where the test file using it is located. 
  4. Please do not hesitate to contact the project owners before creating a new fixture. 
 
