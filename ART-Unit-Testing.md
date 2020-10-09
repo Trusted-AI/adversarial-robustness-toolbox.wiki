@@ -120,7 +120,7 @@ there is no need to add such `master_seed(1234)` seeds within test code.
 Here is a list of most common ART fixtures available when writing tests. They can be found in any of the pytest 
 `conftest.py` files within the project
 
-## 4.1 **Dataset fixtures:**
+### 4.1 **Dataset fixtures:**
 | Fixture Name | Purpose | 
 | :------------- | :---------- | 
 | `get_mnist_dataset` | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
@@ -133,7 +133,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 | `image_data_generator` | returns an image data generator specific to framework the test is being run with|
 | `create_test_image` | creates a default test image |
 
-## 4.2 **Component fixtures:**
+### 4.2 **Component fixtures:**
 | Fixture Name | Purpose | 
 | :------------- | :---------- | 
 |  `image_dl_estimator` | provides an image deep learning estimator corresponding to the framework the test is being run with | 
@@ -143,7 +143,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 | `decision_tree_estimator` | return a decision tree estimator specific to framework the test is being run with| 
  
  
-## 4.3 **Test Util fixtures:**
+### 4.3 **Test Util fixtures:**
 
 | Fixture Name | Purpose | 
 | :------------- | :---------- | 
@@ -153,7 +153,7 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 |  `expected_values` | Retrieves values expected for a given test, previously stored using the `store_expected_values`. This fixture identifies whether a value needed for this test should take into account what framework the tests is being run with or not. | 
 
 
-## 4.4  **ART markers:**
+## 5. **ART markers:**
 
 ART provides the following markers:
 
@@ -164,7 +164,7 @@ ART provides the following markers:
 | `@pytest.mark.skip_travis()` | to be used in exceptional circumstances. This indicates that this test should be ignored by Travis| 
 | DEPRECATED `@pytest.mark.only_with_platform("keras")` | This marker is deprecated and should only be used for legacy tests that are not yet framework agnostic. Instead use `@pytest.mark.skipMlFramework` | 
 
-## 5. Testing code with Expected Values
+## 6. Testing code with Expected Values
 At times, tests require to assert that a given component produces an expected value. Such expected values can at times 
 be numerous and consist of very large arrays which make the test code unnecessary convoluted and much harder to read. 
 ART provides two helper fixtures which cache any expected values required and thus makes your test code much more 
