@@ -154,6 +154,9 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 
 
 ## 4.4  **ART markers:**
+
+ART provides the following markers:
+
 | Fixture Name | Purpose | 
 | :------------- | :---------- | 
 | `@pytest.mark.framework_agnostic` | indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework will suffice.   | 
