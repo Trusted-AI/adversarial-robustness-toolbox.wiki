@@ -110,9 +110,8 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 |  `image_dl_estimator` | provides an image deep learning estimator corresponding to the framework the test is being run with | 
 |  `tabular_dl_estimator` | provides a tabular deep learning estimator corresponding to the framework the test is being run with | 
 |  `image_dl_estimator_defended` | provides a defended version of the estimator returned by `image_dl_estimator` | 
-|  `image_dl_estimator_for_attack` | provides an image deep learning estimator for the framework the test is being run with
-| `decision_tree_estimator` | return a decision tree estimator specific to framework the test is being run with|
- usable to perform a specific attack | 
+|  `image_dl_estimator_for_attack` | provides an image deep learning estimator for the framework the test is being run with usable to perform a specific attack |
+| `decision_tree_estimator` | return a decision tree estimator specific to framework the test is being run with| 
  
  
 ## 4.3 **Test Util fixtures:**
