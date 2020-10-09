@@ -93,8 +93,8 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 
 ## 4.1 **Dataset fixtures:**
 | Column 1       | Column 2     | 
-| :------------- | :----------: | 
-|  `get_mnist_dataset` | <div style="text-align: left"> provides the mnist dataset with the image channel ordered for the relevant framework being used </div>   | 
+| :-------------: | :---------- | 
+|  `get_mnist_dataset` | provides the mnist dataset with the image channel ordered for the relevant framework being used | 
 | You Can Also   | Put Pipes In | 
 
  * `get_mnist_dataset`: provides the mnist dataset with the image channel ordered for the relevant framework being used
