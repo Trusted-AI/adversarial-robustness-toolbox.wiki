@@ -65,8 +65,8 @@ component does not exist yet, the test will fail gracefully and simply output a 
 * **@pytest.mark.framework_agnostic:** The `@pytest.mark.framework_agnostic` pytest marker should be used in most cases.
 It indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework 
 specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework
-will suffice. ART will thus run this test with its default framework. While most tests will fit this category, a few 
-exceptions will eventually occur. Tests located in `estimators/classification/test_common_deeplearning.py` for example
+will suffice. ART will thus run this test with a random framework. While most tests will fit this category, a few 
+exceptions will eventually occur. Tests located in [test_deeplearning_specific.p](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_specific.py) for example
 must always be run with all the frameworks since they check whether each framework specific implementations of ART 
 classifiers produce the exact same outputs.
 
@@ -83,8 +83,8 @@ Finally, in addition to using fixtures, the following conventions are used acros
  1. Test files and tests themselves should not contain any reference to specific frameworks.
  2. Any framework specific test code (eg: `if framework == "tensorflow": do this`) should be
  placed in the relevant `conftest.py` file
-* An ART test framework general random generator seed is already set within the project root `conftest.py` file. Hence 
-there is no need to add such seeds within test code.  
+ 3. An ART-wid random generator master seed is already set within the project root `conftest.py` file. Hence 
+there is no need to add such `master_seed(1234)` seeds within test code.  
 
 
 ## 4. Common useful ART fixtures and markers to be aware of 
