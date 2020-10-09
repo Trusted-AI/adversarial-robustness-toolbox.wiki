@@ -110,7 +110,7 @@ In order to keep ART tests maintainable over time, it is essential we use standa
  4. Please do not hesitate to contact the project owners before creating a new fixture. 
 
 ### 3.3 Reducing test code duplication
- 1. An ART-wide **random generator master seed** is already set within the project root `conftest.py` file. Hence 
+ 1. An ART-wide random generator master seed is already set within the project root `conftest.py` file. Hence 
 there is no need to add such `master_seed(1234)` seeds within test code.
  2. If the same test needs to be ran for multiple combinations of parameters, please do not create loops for each parameter combination. Instead please use the standard pytest `@pytest.mark.parametrize` parameterization(eg: [test_deeplearning_common.py::test_loss_functions()](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/estimators/classification/test_deeplearning_common.py) ) 
  3. If test code is repeated across tests, please instead encapsulate this repeated code in a method named `back_end_<testing_this>` and call this method in each test (eg: [test_membership_inference.py::backend_check_accuracy()](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/tests/attacks/inference/test_membership_inference.py))
