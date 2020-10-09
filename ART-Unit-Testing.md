@@ -38,7 +38,7 @@ specific code should be hidden and placed within the relevant pytest `conftest.p
 The following example presents a typical ART test.
 ```
 @pytest.mark.framework_agnostic
-def test_myTest(get_default_mnist_subset, get_image_classifier_list):
+def test_myTest(art_warning, get_default_mnist_subset, get_image_classifier_list):
     try:
         (x_train_mnist, y_train_mnist), (x_test_mnist, y_test_mnist) = get_default_mnist_subset
     
@@ -48,8 +48,8 @@ def test_myTest(get_default_mnist_subset, get_image_classifier_list):
         labels = np.argmax(y_test_mnist, axis=1)
         accuracy_2 = np.sum(np.argmax(classifier.predict(x_test_mnist), axis=1) == labels) / x_test_mnist.shape[0]
         assert accuracy_2 == 0.99
-    except NotImplementedError as e:
-        warnings.warn(UserWarning(e))
+    except ARTTestException as e:
+        art_warning(e)
 ```
 
 * **get_default_mnist_subset:** The test avails of the `get_default_mnist_subset` fixture which takes care of retrieving 
@@ -70,9 +70,9 @@ exceptions will eventually occur. Tests located in `estimators/classification/te
 must always be run with all the frameworks since they check whether each framework specific implementations of ART 
 classifiers produce the exact same outputs.
 
-* **try/except and warnings:** In some cases, framework specific implementations of classifiers or other components 
+* **try/except and art_warning:** In some cases, framework specific implementations of classifiers or other components 
 needed will not have been implemented yet for a given framework. In order to gracefully move on to the next test, ART
-tests should be contained within a `try/except` clause and a pytest warning should be created. This will produces a 
+tests should be contained within a `try/except` clause with a `art_warning` should be created. This will produces a 
 report after the testing completes listing the components implementations currently missing for a given framework. 
  
 Finally, in addition to using fixtures, the following conventions are used across ART tests:
@@ -80,7 +80,7 @@ Finally, in addition to using fixtures, the following conventions are used acros
 * Test files and tests themselves should not contain any reference to specific frameworks.
 * Any framework specific test code (eg: `if framework == "tensorflow": do this`) should be
  placed in the relevant `conftest.py` file
-* A ART test framework general random generator seed is already set within the project root `conftest.py` file. Hence 
+* An ART test framework general random generator seed is already set within the project root `conftest.py` file. Hence 
 there is no need to add such seeds within test code.  
 
 
