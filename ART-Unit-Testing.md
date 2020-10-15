@@ -162,6 +162,7 @@ ART provides the following markers:
 | `@pytest.mark.framework_agnostic` | indicates that, although the test can be run successfully in any framework, it does not dependent upon any framework specific implementations. Hence there is no need to run the same test across all frameworks, only one random framework will suffice.   | 
 | `@pytest.mark.skipMlFramework("tensorflow","scikitlearn", etc...)` | indicates that a test currently fails when ran using a   specific to be skipped for specific mlFramework values. Valid values are: `"tensorflow1"`, `"tensorflow2"`, `"keras"`, `"kerastf"`, `"pytorch"`, `"mxnet"`, `"scikitlearn"`, as well as `"tensorflow"` (shorthand for `"tensorflow1"`, `"tensorflow2"`) `"dl_frameworks"` (shorthand for `"tensorflow"`, `"keras"`, `"kerastf"`, `"pytorch"`, `"mxnet"`), `"non_dl_frameworks"` (shorthand for `"scikitlearn"`)| 
 | `@pytest.mark.skip_travis()` | to be used in exceptional circumstances. This indicates that this test should be ignored by Travis| 
+| `@pytest.mark.skipModule("apex.amp", etc)` | Checks whether a python module exists within the virtual environment and if not skips the test (currently supported values are "apex.amp", "deepspeech_pytorch")| 
 | DEPRECATED `@pytest.mark.only_with_platform("keras")` | This marker is deprecated and should only be used for legacy tests that are not yet framework agnostic. Instead use `@pytest.mark.skipMlFramework` | 
 
 ## 6. Testing code with Expected Values
