@@ -134,6 +134,8 @@ Here is a list of most common ART fixtures available when writing tests. They ca
 | `image_iterator` | returns an image iterator specific to framework the test is being run with|
 | `image_data_generator` | returns an image data generator specific to framework the test is being run with|
 | `create_test_image` | creates a default test image |
+| `audio_data` | Create audio fixtures of shape (nb_samples=3,) with elements of variable length |
+| `audio_batch_padded` | Create audio fixtures of shape (batch_size=2,) with elements of variable length. |
 
 ### 4.2 **Component fixtures:**
 | Fixture Name | Purpose | 
