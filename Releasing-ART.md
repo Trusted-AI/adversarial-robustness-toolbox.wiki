@@ -1,7 +1,7 @@
 # Release process
-1. Merge all desired changes to `master`. Assuming the merge is from branch `dev` to `master`, that would be
+1. Merge all desired changes to `main`. Assuming the merge is from branch `dev` to `main`, that would be
 ```
-git checkout master
+git checkout main
 git merge --no-ff --no-commit dev
 ```
 Fix any conflicts, update docs in `docs` folder and `README.md`, etc., then commit the merge.
