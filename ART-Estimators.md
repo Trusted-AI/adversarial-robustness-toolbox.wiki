@@ -19,6 +19,7 @@
 # 3. Speech Recognition
 
 * PyTorch DeepSpeech
+* TensorFlow Lingvo ASR (ART 1.5)
 
 # 4. Certification
 
