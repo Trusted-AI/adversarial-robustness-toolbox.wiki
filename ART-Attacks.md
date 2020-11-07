@@ -72,6 +72,8 @@
 ## 4.2 Membership Inference
 * Membership Inference Black-Box
 * Membership Inference Black-Box Rule-Based
+* Label-Only Boundary Distance Attack (ART 1.5)
+* Label-Only Gap Attack (ART 1.5)
 
 ## 4.3 Model Inversion
 * MIFace ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
