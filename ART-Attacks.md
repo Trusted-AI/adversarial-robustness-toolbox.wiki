@@ -21,7 +21,7 @@
 * **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
 * **High Confidence Low Uncertainty** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
 * **Iterative Frame Saliency** ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
-* DPatch ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4))
+* **DPatch** ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4))
 
   DPatch creates digital, rectangular patches that attack object detectors.
 
