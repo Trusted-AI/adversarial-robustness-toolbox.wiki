@@ -4,41 +4,41 @@
 4. [Inference](#4-inference-attacks)
 
 # 1. Evasion Attacks
-* Auto-Attack ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
+* **Auto-Attack** ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 
   Auto-Attack runs one or more evasion attacks, defaults or provided by the user, against a classification task. Auto-Attack optimises the attack strength by only attacking correctly classified samples and by first running the untargeted version of each attack followed by running the targeted version against each possible target label.
 
 ## 1.1 White-box
-* Auto Projected Gradient Descent (Auto-PGD) ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
+* **Auto Projected Gradient Descent (Auto-PGD)** ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 
   Auto Projected Gradient Descent attacks classification and optimizes its attack strength by adapting the step size across iterations depending on the overall attack budget and progress of the optimisations. After adapting its steps size Auto-Attack restarts from the best example found so far.
 
-* Shadow Attack ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
+* **Shadow Attack** ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
 
   Shadow Attack causes certifiably robust networks to misclassify an image and produce "spoofed" certificates of robustness by applying large but naturally looking perturbations. 
 
-* Wasserstein Attack ([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
-* Targeted Universal Adversarial Perturbations ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
-* High Confidence Low Uncertainty ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
-* Iterative Frame Saliency ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
+* **Wasserstein Attack** ([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
+* **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
+* **High Confidence Low Uncertainty** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
+* **Iterative Frame Saliency** ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
 * DPatch ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4))
 
   DPatch creates digital, rectangular patches that attack object detectors.
 
-* ShapeShifter ([Chen et al., 2018](https://arxiv.org/abs/1804.05810))
-* Projected Gradient Descent (PGD) ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
-* NewtonFool ([Jang et al., 2017](http://doi.acm.org/10.1145/3134600.3134635))
-* Elastic Net ([Chen et al., 2017](https://arxiv.org/abs/1709.04114))
-* Adversarial Patch ([Brown et al., 2017](https://arxiv.org/abs/1712.09665))
-* Decision Tree Attack ([Papernot et al., 2016](https://arxiv.org/abs/1605.07277))
-* Carlini & Wagner (C&W) `L_2` and `L_inf` attack ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644))
-* Basic Iterative Method (BIM) ([Kurakin et al., 2016](https://arxiv.org/abs/1607.02533))
-* Jacobian Saliency Map ([Papernot et al., 2016](https://arxiv.org/abs/1511.07528))
-* Universal Perturbation ([Moosavi-Dezfooli et al., 2016](https://arxiv.org/abs/1610.08401))
-* Feature Adversaries ([Sabour et al., 2016](https://arxiv.org/abs/1511.05122))
-* DeepFool ([Moosavi-Dezfooli et al., 2015](https://arxiv.org/abs/1511.04599))
-* Virtual Adversarial Method ([Miyato et al., 2015](https://arxiv.org/abs/1507.00677))
-* Fast Gradient Method ([Goodfellow et al., 2014](https://arxiv.org/abs/1412.6572))
+* **ShapeShifter** ([Chen et al., 2018](https://arxiv.org/abs/1804.05810))
+* **Projected Gradient Descent (PGD)** ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
+* **NewtonFool** ([Jang et al., 2017](http://doi.acm.org/10.1145/3134600.3134635))
+* **Elastic Net** ([Chen et al., 2017](https://arxiv.org/abs/1709.04114))
+* **Adversarial Patch** ([Brown et al., 2017](https://arxiv.org/abs/1712.09665))
+* **Decision Tree Attack** ([Papernot et al., 2016](https://arxiv.org/abs/1605.07277))
+* **Carlini & Wagner (C&W) `L_2` and `L_inf` attack** ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644))
+* **Basic Iterative Method (BIM)** ([Kurakin et al., 2016](https://arxiv.org/abs/1607.02533))
+* **Jacobian Saliency Map** ([Papernot et al., 2016](https://arxiv.org/abs/1511.07528))
+* **Universal Perturbation** ([Moosavi-Dezfooli et al., 2016](https://arxiv.org/abs/1610.08401))
+* **Feature Adversaries** ([Sabour et al., 2016](https://arxiv.org/abs/1511.05122))
+* **DeepFool** ([Moosavi-Dezfooli et al., 2015](https://arxiv.org/abs/1511.04599))
+* **Virtual Adversarial Method** ([Miyato et al., 2015](https://arxiv.org/abs/1507.00677))
+* **Fast Gradient Method** ([Goodfellow et al., 2014](https://arxiv.org/abs/1412.6572))
 
 ## 1.2 Black-box
 * Square Attack ([Andriushchenko et al., 2020](https://arxiv.org/abs/1912.00049))
