@@ -3,17 +3,22 @@
 3. [Extraction](#3-extraction-attacks)
 4. [Inference](#4-inference-attacks)
 
+The attack descriptions include a link to the original publication and tags describing framework-support of implementations in ART: 
+- `all/Numpy`: implementation based on Numpy to support all frameworks
+- `TensorFlow`: implementation based on TensorFlow optimised for TensorFlow estimators
+- `PyTorch`: implementation based on PyTorch optimised for PyTorch estimators
+
 # 1. Evasion Attacks
 * **Auto-Attack** ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
 
   Auto-Attack runs one or more evasion attacks, defaults or provided by the user, against a classification task. Auto-Attack optimises the attack strength by only attacking correctly classified samples and by first running the untargeted version of each attack followed by running the targeted version against each possible target label.
 
 ## 1.1 White-box
-* **Auto Projected Gradient Descent (Auto-PGD)** ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
+* **Auto Projected Gradient Descent (Auto-PGD)** ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690)) `all/Numpy`
 
   Auto Projected Gradient Descent attacks classification and optimizes its attack strength by adapting the step size across iterations depending on the overall attack budget and progress of the optimisations. After adapting its steps size Auto-Attack restarts from the best example found so far.
 
-* **Shadow Attack** ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937))
+* **Shadow Attack** ([Ghiasi et al., 2020](https://arxiv.org/abs/2003.08937)) `TensorFlow`, `PyTorch`
 
   Shadow Attack causes certifiably robust networks to misclassify an image and produce "spoofed" certificates of robustness by applying large but naturally looking perturbations. 
 
