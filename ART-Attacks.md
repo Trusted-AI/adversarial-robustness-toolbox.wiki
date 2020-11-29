@@ -24,9 +24,9 @@ The attack descriptions include a link to the original publication and tags desc
 
 * **Wasserstein Attack** ([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
 * **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
-* **High Confidence Low Uncertainty** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606))
+* **High Confidence Low Uncertainty** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606)) `all/Numpy`
 * **Iterative Frame Saliency** ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
-* **DPatch** ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4))
+* **DPatch** ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4)) `all/Numpy`
 
   DPatch creates digital, rectangular patches that attack object detectors.
 
@@ -34,16 +34,16 @@ The attack descriptions include a link to the original publication and tags desc
 * **Projected Gradient Descent (PGD)** ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
 * **NewtonFool** ([Jang et al., 2017](http://doi.acm.org/10.1145/3134600.3134635))
 * **Elastic Net** ([Chen et al., 2017](https://arxiv.org/abs/1709.04114))
-* **Adversarial Patch** ([Brown et al., 2017](https://arxiv.org/abs/1712.09665))
-* **Decision Tree Attack** ([Papernot et al., 2016](https://arxiv.org/abs/1605.07277))
+* **Adversarial Patch** ([Brown et al., 2017](https://arxiv.org/abs/1712.09665)) `all/Numpy`, `TensorFlow`
+* **Decision Tree Attack** ([Papernot et al., 2016](https://arxiv.org/abs/1605.07277)) `all/Numpy`
 * **Carlini & Wagner (C&W) `L_2` and `L_inf` attack** ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644))
-* **Basic Iterative Method (BIM)** ([Kurakin et al., 2016](https://arxiv.org/abs/1607.02533))
+* **Basic Iterative Method (BIM)** ([Kurakin et al., 2016](https://arxiv.org/abs/1607.02533)) `all/Numpy`
 * **Jacobian Saliency Map** ([Papernot et al., 2016](https://arxiv.org/abs/1511.07528))
 * **Universal Perturbation** ([Moosavi-Dezfooli et al., 2016](https://arxiv.org/abs/1610.08401))
-* **Feature Adversaries** ([Sabour et al., 2016](https://arxiv.org/abs/1511.05122))
+* **Feature Adversaries** ([Sabour et al., 2016](https://arxiv.org/abs/1511.05122)) `all/Numpy`
 * **DeepFool** ([Moosavi-Dezfooli et al., 2015](https://arxiv.org/abs/1511.04599))
 * **Virtual Adversarial Method** ([Miyato et al., 2015](https://arxiv.org/abs/1507.00677))
-* **Fast Gradient Method** ([Goodfellow et al., 2014](https://arxiv.org/abs/1412.6572))
+* **Fast Gradient Method** ([Goodfellow et al., 2014](https://arxiv.org/abs/1412.6572)) `all/Numpy`
 
 ## 1.2 Black-box
 * **Square Attack** ([Andriushchenko et al., 2020](https://arxiv.org/abs/1912.00049))
