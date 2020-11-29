@@ -41,39 +41,39 @@
 * **Fast Gradient Method** ([Goodfellow et al., 2014](https://arxiv.org/abs/1412.6572))
 
 ## 1.2 Black-box
-* Square Attack ([Andriushchenko et al., 2020](https://arxiv.org/abs/1912.00049))
-* HopSkipJump Attack ([Chen et al., 2019](https://arxiv.org/abs/1904.02144))
-* Threshold Attack ([Vargas et al., 2019](https://arxiv.org/abs/1906.06026))
-* Pixel Attack ([Vargas et al., 2019](https://arxiv.org/abs/1906.06026), [Su et al., 2019](https://ieeexplore.ieee.org/abstract/document/8601309/citations#citations))
-* Simple Black-box Adversarial (SimBA) ([Guo et al., 2019](https://arxiv.org/abs/1905.07121))
-* Spatial Transformation ([Engstrom et al., 2017](https://arxiv.org/abs/1712.02779))
-* Query-efficient Black-box ([Ilyas et al., 2017](https://arxiv.org/abs/1712.07113))
-* Zeroth Order Optimisation (ZOO) ([Chen et al., 2017](https://arxiv.org/abs/1708.03999))
-* Decision-based/Boundary Attack ([Brendel et al., 2018](https://arxiv.org/abs/1712.04248))
+* **Square Attack** ([Andriushchenko et al., 2020](https://arxiv.org/abs/1912.00049))
+* **HopSkipJump Attack** ([Chen et al., 2019](https://arxiv.org/abs/1904.02144))
+* **Threshold Attack** ([Vargas et al., 2019](https://arxiv.org/abs/1906.06026))
+* **Pixel Attack** ([Vargas et al., 2019](https://arxiv.org/abs/1906.06026), [Su et al., 2019](https://ieeexplore.ieee.org/abstract/document/8601309/citations#citations))
+* **Simple Black-box Adversarial (SimBA)** ([Guo et al., 2019](https://arxiv.org/abs/1905.07121))
+* **Spatial Transformation** ([Engstrom et al., 2017](https://arxiv.org/abs/1712.02779))
+* **Query-efficient Black-box** ([Ilyas et al., 2017](https://arxiv.org/abs/1712.07113))
+* ****Zeroth Order Optimisation (ZOO)**** ([Chen et al., 2017](https://arxiv.org/abs/1708.03999))
+* **Decision-based/Boundary Attack** ([Brendel et al., 2018](https://arxiv.org/abs/1712.04248))
 
 # 2. Poisoning Attacks
-* Adversarial Backdoor Embedding ([Tan and Shokri, 2019](https://arxiv.org/abs/1905.13409))
-* Clean Label Feature Collision Attack ([Shafahi, Huang et. al., 2018](https://arxiv.org/abs/1804.00792))
-* Backdoor Attack ([Gu, et. al., 2017](https://arxiv.org/abs/1708.06733))
-* Poisoning Attack on Support Vector Machines (SVM) ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
+* **Adversarial Backdoor Embedding** ([Tan and Shokri, 2019](https://arxiv.org/abs/1905.13409))
+* **Clean Label Feature Collision Attack** ([Shafahi, Huang et. al., 2018](https://arxiv.org/abs/1804.00792))
+* **Backdoor Attack** ([Gu, et. al., 2017](https://arxiv.org/abs/1708.06733))
+* **Poisoning Attack on Support Vector Machines (SVM)** ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
 
 # 3. Extraction Attacks
-* Functionally Equivalent Extraction ([Jagielski et al., 2019](https://arxiv.org/abs/1909.01838))
-* Copycat CNN ([Correia-Silva et al., 2018](https://arxiv.org/abs/1806.05476))
-* KnockoffNets ([Orekondy et al., 2018](https://arxiv.org/abs/1812.02766))
+* **Functionally Equivalent Extraction** ([Jagielski et al., 2019](https://arxiv.org/abs/1909.01838))
+* **Copycat CNN** ([Correia-Silva et al., 2018](https://arxiv.org/abs/1806.05476))
+* **KnockoffNets** ([Orekondy et al., 2018](https://arxiv.org/abs/1812.02766))
 
 # 4. Inference Attacks
 
 ## 4.1 Attribute Inference
-* Attribute Inference Black-Box
-* Attribute Inference White-Box Lifestyle DecisionTree ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
-* Attribute Inference White-Box DecisionTree ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
+* **Attribute Inference Black-Box**
+* **Attribute Inference White-Box Lifestyle DecisionTree** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
+* **Attribute Inference White-Box DecisionTree** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
 
 ## 4.2 Membership Inference
-* Membership Inference Black-Box
-* Membership Inference Black-Box Rule-Based
-* Label-Only Boundary Distance Attack ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321)) (ART 1.5)
-* Label-Only Gap Attack ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321)) (ART 1.5)
+* **Membership Inference Black-Box**
+* **Membership Inference Black-Box Rule-Based**
+* **Label-Only Boundary Distance Attack** ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321)) (ART 1.5)
+* **Label-Only Gap Attack** ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321)) (ART 1.5)
 
 ## 4.3 Model Inversion
-* MIFace ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
+* **MIFace** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
