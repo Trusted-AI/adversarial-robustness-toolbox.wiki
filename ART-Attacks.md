@@ -28,7 +28,10 @@ The attack descriptions include a link to the original publication and tags desc
 
   Wasserstein Attack generates adversarial examples with minimised Wasserstein distances and perturbations according to the content of the original images.
 
-* **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
+* **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502)) `all/Numpy`
+
+  This attack creates targeted universal adversarial perturbations combining iterative methods to generate untargeted examples and fast gradient sign method to create a targeted perturbation.
+
 * **High Confidence Low Uncertainty (HCLU) Attack** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606)) `GPy`
 
   The HCLU attack Creates adversarial examples achieving high confidence and low uncertainty on a Gaussian process classifier.
