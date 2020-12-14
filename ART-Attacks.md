@@ -7,8 +7,8 @@ Work in progress ...
 
 The attack descriptions include a link to the original publication and tags describing framework-support of implementations in ART: 
 - `all/Numpy`: implementation based on Numpy to support all frameworks
-- `TensorFlow`: implementation based on TensorFlow optimised for TensorFlow estimators
-- `PyTorch`: implementation based on PyTorch optimised for PyTorch estimators
+- `TensorFlow`: implementation optimised for TensorFlow
+- `PyTorch`: implementation optimised for PyTorch
 
 # 1. Evasion Attacks
 * **Auto-Attack** ([Croce and Hein, 2020](https://arxiv.org/abs/2003.01690))
@@ -114,6 +114,10 @@ The attack descriptions include a link to the original publication and tags desc
 ## 4.3 Model Inversion
 * **MIFace** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
 
+  Inference attack exploiting adversarial access to an model to learn information its training data using confidence values revealed in predictions.
+
 ## 4.4 Reconstruction
 * **Database Reconstruction**
+
+  Implementation of a database reconstruction attack inferring the missing row of a training dataset for trained model.
 
