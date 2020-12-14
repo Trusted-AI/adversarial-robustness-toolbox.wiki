@@ -50,7 +50,7 @@ The attack descriptions include a link to the original publication and tags desc
 
 * **Robust DPatch** ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4), ([Lee and Kolter, 2019](https://arxiv.org/abs/1906.11897))) `all/Numpy`
 
-  A Robst version of DPatch including sign gradients and expectations over transformations.
+  A Robust version of DPatch including sign gradients and expectations over transformations.
 
 * **ShapeShifter** ([Chen et al., 2018](https://arxiv.org/abs/1804.05810))
 * **Projected Gradient Descent (PGD)** ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
