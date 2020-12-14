@@ -29,8 +29,14 @@ The attack descriptions include a link to the original publication and tags desc
   Wasserstein Attack generates adversarial examples with minimised Wasserstein distances and perturbations according to the content of the original images.
 
 * **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
-* **High Confidence Low Uncertainty** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606)) `all/Numpy`
+* **High Confidence Low Uncertainty (HCLU) Attack** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606)) `GPy`
+
+  The HCLU attack Creates adversarial examples achieving high confidence and low uncertainty on a Gaussian process classifier.
+
 * **Iterative Frame Saliency** ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
+
+  The Iterative Frame Saliency attack creates adversarial examples for optical flow-based image and video classification models.
+
 * **DPatch** ([Liu et al., 2018](https://arxiv.org/abs/1806.02299v4)) `all/Numpy`
 
   DPatch creates digital, rectangular patches that attack object detectors.
