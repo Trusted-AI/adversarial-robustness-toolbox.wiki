@@ -98,14 +98,18 @@ The attack descriptions include a link to the original publication and tags desc
 
 ## 4.1 Attribute Inference
 * **Attribute Inference Black-Box**
-* **Attribute Inference White-Box Lifestyle DecisionTree** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
-* **Attribute Inference White-Box DecisionTree** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
+* **Attribute Inference White-Box Lifestyle Decision Tree** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
+* **Attribute Inference White-Box Decision Tree** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
 
 ## 4.2 Membership Inference
 * **Membership Inference Black-Box**
 * **Membership Inference Black-Box Rule-Based**
-* **Label-Only Boundary Distance Attack** ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321)) (ART 1.5)
-* **Label-Only Gap Attack** ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321)) (ART 1.5)
+* **Label-Only Boundary Distance Attack** ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321))
+* **Label-Only Gap Attack** ([Choquette-Choo et al., 2020](https://arxiv.org/abs/2007.14321))
 
 ## 4.3 Model Inversion
 * **MIFace** ([Fredrikson et al., 2015](https://dl.acm.org/doi/10.1145/2810103.2813677))
+
+## 4.4 Reconstruction
+* **Database Reconstruction**
+
