@@ -53,8 +53,17 @@ The attack descriptions include a link to the original publication and tags desc
 * **NewtonFool** ([Jang et al., 2017](http://doi.acm.org/10.1145/3134600.3134635))
 * **Elastic Net** ([Chen et al., 2017](https://arxiv.org/abs/1709.04114))
 * **Adversarial Patch** ([Brown et al., 2017](https://arxiv.org/abs/1712.09665)) `all/Numpy`, `TensorFlow`
+
+  This attack generates adversarial patches that can be printed and applied in the physical world to attack image and video classification models.
+
 * **Decision Tree Attack** ([Papernot et al., 2016](https://arxiv.org/abs/1605.07277)) `all/Numpy`
-* **Carlini & Wagner (C&W) `L_2` and `L_inf` attack** ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644))
+
+   The Decision Tree Attack creates adversarial examples for decision tree classifiers by exploiting the structure of the tree and searching for leaves with different classes near the leaf corresponding to the prediction for the benign sample.
+
+* **Carlini & Wagner (C&W) `L_2` and `L_inf` attack** ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644)) `all/Numpy`, `TensorFlow`
+
+  The Carlini & Wagner attacks in L2 and Linf norm are some of the strongest white-box attacks. A major difference with respect to the original implementation (https://github.com/carlini/nn_robust_attacks) is that ART's implementation uses line search in the optimization of the attack objective.
+
 * **Basic Iterative Method (BIM)** ([Kurakin et al., 2016](https://arxiv.org/abs/1607.02533)) `all/Numpy`
 * **Jacobian Saliency Map** ([Papernot et al., 2016](https://arxiv.org/abs/1511.07528))
 * **Universal Perturbation** ([Moosavi-Dezfooli et al., 2016](https://arxiv.org/abs/1610.08401))
