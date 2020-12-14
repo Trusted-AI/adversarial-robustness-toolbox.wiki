@@ -60,7 +60,7 @@ The attack descriptions include a link to the original publication and tags desc
 
    The Decision Tree Attack creates adversarial examples for decision tree classifiers by exploiting the structure of the tree and searching for leaves with different classes near the leaf corresponding to the prediction for the benign sample.
 
-* **Carlini & Wagner (C&W) `L_2` and `L_inf` attack** ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644)) `all/Numpy`, `TensorFlow`
+* **Carlini & Wagner (C&W) `L_2` and `L_inf` attack** ([Carlini and Wagner, 2016](https://arxiv.org/abs/1608.04644)) `all/Numpy`
 
   The Carlini & Wagner attacks in L2 and Linf norm are some of the strongest white-box attacks. A major difference with respect to the original implementation (https://github.com/carlini/nn_robust_attacks) is that ART's implementation uses line search in the optimization of the attack objective.
 
