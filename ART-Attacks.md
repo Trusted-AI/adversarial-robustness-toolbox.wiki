@@ -24,7 +24,10 @@ The attack descriptions include a link to the original publication and tags desc
 
   Shadow Attack causes certifiably robust networks to misclassify an image and produce "spoofed" certificates of robustness by applying large but naturally looking perturbations. 
 
-* **Wasserstein Attack** ([Wong et al., 2020](https://arxiv.org/abs/1902.07906))
+* **Wasserstein Attack** ([Wong et al., 2020](https://arxiv.org/abs/1902.07906)) `all/Numpy`
+
+  Wasserstein Attack generates adversarial examples with minimised Wasserstein distances and perturbations according to the content of the original images.
+
 * **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502))
 * **High Confidence Low Uncertainty** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606)) `all/Numpy`
 * **Iterative Frame Saliency** ([Inkawhich et al., 2018](https://arxiv.org/abs/1811.11875))
