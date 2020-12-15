@@ -72,7 +72,13 @@ The attack descriptions include a link to the original publication and tags desc
 * **Jacobian Saliency Map** ([Papernot et al., 2016](https://arxiv.org/abs/1511.07528))
 * **Universal Perturbation** ([Moosavi-Dezfooli et al., 2016](https://arxiv.org/abs/1610.08401))
 * **Feature Adversaries** ([Sabour et al., 2016](https://arxiv.org/abs/1511.05122)) `all/Numpy`
-* **DeepFool** ([Moosavi-Dezfooli et al., 2015](https://arxiv.org/abs/1511.04599))
+
+  Feature Adversaries manipulates images as inputs to neural networks to mimic the intermediate representations/layers of the original images while changing its classification.
+
+* **DeepFool** ([Moosavi-Dezfooli et al., 2015](https://arxiv.org/abs/1511.04599)) `all/Numpy`
+
+  DeepFool efficiently computes perturbations that fool deep networks, and thus reliably quantifies the robustness of these classifiers.
+
 * **Virtual Adversarial Method** ([Miyato et al., 2015](https://arxiv.org/abs/1507.00677))
 * **Fast Gradient Method** ([Goodfellow et al., 2014](https://arxiv.org/abs/1412.6572)) `all/Numpy`
 
