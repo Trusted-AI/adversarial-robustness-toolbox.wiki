@@ -28,6 +28,10 @@ The attack descriptions include a link to the original publication and tags desc
 
   Wasserstein Attack generates adversarial examples with minimised Wasserstein distances and perturbations according to the content of the original images.
 
+* **Imperceptible, Robust, and Targeted Adversarial Examples for Automatic Speech Recognition** ([Qin et al., 2019](https://arxiv.org/abs/1903.10346)) `TensorFlow`, `PyTorch`
+
+  The attack extends the previous work of Carlini and Wagner (2018) to construct effective imperceptible audio adversarial examples.
+
 * **Brendel & Bethge Attack** ([Brendel et al., 2019](https://arxiv.org/abs/1911.06502)) `all/Numpy`
 
   Brendel & Bethge attack is a powerful gradient-based adversarial attack that follows the adversarial boundary (the boundary between the space of adversarial and non-adversarial images as defined by the adversarial criterion) to find the minimum distance to the clean image.
@@ -35,6 +39,10 @@ The attack descriptions include a link to the original publication and tags desc
 * **Targeted Universal Adversarial Perturbations** ([Hirano and Takemoto, 2019](https://arxiv.org/abs/1911.06502)) `all/Numpy`
 
   This attack creates targeted universal adversarial perturbations combining iterative methods to generate untargeted examples and fast gradient sign method to create a targeted perturbation.
+
+* **Audio Adversarial Examples: Targeted Attacks on Speech-to-Text** ([Carlini and Wagner, 2018](https://arxiv.org/abs/1801.01944)) `all/Numpy`
+
+  The attack constructs targeted audio adversarial examples on automatic speech recognition.
 
 * **High Confidence Low Uncertainty (HCLU) Attack** ([Grosse et al., 2018](https://arxiv.org/abs/1812.02606)) `GPy`
 
