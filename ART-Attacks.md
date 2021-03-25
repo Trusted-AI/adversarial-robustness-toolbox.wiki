@@ -64,7 +64,7 @@ The attack descriptions include a link to the original publication and tags desc
 * **Projected Gradient Descent (PGD)** ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
 * **NewtonFool** ([Jang et al., 2017](http://doi.acm.org/10.1145/3134600.3134635))
 * **Elastic Net** ([Chen et al., 2017](https://arxiv.org/abs/1709.04114))
-* **Adversarial Patch** ([Brown et al., 2017](https://arxiv.org/abs/1712.09665)) `all/Numpy`, `TensorFlow`
+* **Adversarial Patch** ([Brown et al., 2017](https://arxiv.org/abs/1712.09665)) `all/Numpy`, `TensorFlow`, `PyTorch`
 
   This attack generates adversarial patches that can be printed and applied in the physical world to attack image and video classification models.
 
@@ -104,8 +104,9 @@ The attack descriptions include a link to the original publication and tags desc
 # 2. Poisoning Attacks
 * **Adversarial Backdoor Embedding** ([Tan and Shokri, 2019](https://arxiv.org/abs/1905.13409))
 * **Clean Label Feature Collision Attack** ([Shafahi, Huang et. al., 2018](https://arxiv.org/abs/1804.00792))
-* **Backdoor Attack** ([Gu, et. al., 2017](https://arxiv.org/abs/1708.06733))
+* **Backdoor Attack** ([Gu et. al., 2017](https://arxiv.org/abs/1708.06733))
 * **Poisoning Attack on Support Vector Machines (SVM)** ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
+* **Bullseye Polytope** ([Aghakhani et al., 2020](https://arxiv.org/abs/2005.00191))
 
 # 3. Extraction Attacks
 * **Functionally Equivalent Extraction** ([Jagielski et al., 2019](https://arxiv.org/abs/1909.01838))
