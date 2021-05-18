@@ -2,11 +2,36 @@
 
 ### Installation with `pip`
 
-The toolbox is designed and tested to run with Python 3. 
-ART can be installed from the PyPi repository using `pip`:
+ART is designed and tested to run with Python 3.
+
+ART and its core dependencies (excluding frameworks, e.g. TensorFlow, and tool specific dependencies, these have to be installed separately or with the install options below) can be installed from the PyPI repository using `pip`:
 
 ```bash
 pip install adversarial-robustness-toolbox
+```
+
+ART provides the following install options (option_name: target):
+
+- docs: Documentation
+- catboost: CatBoost
+- gpy: GPy
+- keras: Keras
+- lightgbm: LightGBM
+- mxnet: MXNet
+- tensorflow: TensorFlow
+- tensorflow_image: TensorFlow + image/video
+- tensorflow_audio: TensorFlow + audio
+- pytorch: PyTorch
+- pytorch_image: PyTorch + image/video
+- pytorch_audio: PyTorch + audio
+- xgboost: XGBboost
+- lingvo_asr: Lingvo ASR
+- all: all dependencies
+
+to be used with:
+
+```bash
+pip install adversarial-robustness-toolbox[option_name]
 ```
 
 ### Manual installation
