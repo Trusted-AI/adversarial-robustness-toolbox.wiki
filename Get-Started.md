@@ -13,7 +13,7 @@ pip install adversarial-robustness-toolbox
 The most recent version of ART can be downloaded or cloned from this repository:
 
 ```bash
-git clone https://github.com/IBM/adversarial-robustness-toolbox
+git clone https://github.com/Trusted-AI/adversarial-robustness-toolbox
 ```
 
 Install ART with the following command from the project folder `adversarial-robustness-toolbox`:
