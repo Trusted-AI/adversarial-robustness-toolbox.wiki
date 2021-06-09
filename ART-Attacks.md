@@ -32,7 +32,7 @@ The attack descriptions include a link to the original publication and tags desc
 
   The attack extends the previous work of Carlini and Wagner (2018) to construct effective imperceptible audio adversarial examples.
 
-* **Brendel & Bethge Attack** ([Brendel et al., 2019](https://arxiv.org/abs/1911.06502)) `all/Numpy`
+* **Brendel & Bethge Attack** ([Brendel et al., 2019](https://arxiv.org/abs/1907.01003)) `all/Numpy`
 
   Brendel & Bethge attack is a powerful gradient-based adversarial attack that follows the adversarial boundary (the boundary between the space of adversarial and non-adversarial images as defined by the adversarial criterion) to find the minimum distance to the clean image.
 
