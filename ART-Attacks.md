@@ -100,6 +100,7 @@ The attack descriptions include a link to the original publication and tags desc
 * **Query-efficient Black-box** ([Ilyas et al., 2017](https://arxiv.org/abs/1712.07113))
 * ****Zeroth Order Optimisation (ZOO)**** ([Chen et al., 2017](https://arxiv.org/abs/1708.03999))
 * **Decision-based/Boundary Attack** ([Brendel et al., 2018](https://arxiv.org/abs/1712.04248))
+* **Geometric Decision-based Attack (GeoDA)** ([Rahmati et al., 2020](https://arxiv.org/abs/2003.06468))
 
 # 2. Poisoning Attacks
 * **Adversarial Backdoor Embedding** ([Tan and Shokri, 2019](https://arxiv.org/abs/1905.13409))
