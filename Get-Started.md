@@ -27,6 +27,7 @@ ART provides the following install options (option_name: target):
 - xgboost: XGBboost
 - lingvo_asr: Lingvo ASR
 - all: all dependencies
+- non_framework: all non-framework dependencies
 
 to be used with:
 
