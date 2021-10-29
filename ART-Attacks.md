@@ -28,6 +28,10 @@ The attack descriptions include a link to the original publication and tags desc
 
   Wasserstein Attack generates adversarial examples with minimised Wasserstein distances and perturbations according to the content of the original images.
 
+* **PE Malware Attacks** ([Suciu et al., 2018](https://arxiv.org/abs/1810.08280), [Demetrio et al., 2020](https://arxiv.org/abs/2008.07125), [Demetrio et al., 2019](https://arxiv.org/abs/1901.03583)) `TensorFlow`
+
+  White-box attacks related to PE malware.
+
 * **Imperceptible, Robust, and Targeted Adversarial Examples for Automatic Speech Recognition** ([Qin et al., 2019](https://arxiv.org/abs/1903.10346)) `TensorFlow`, `PyTorch`
 
   The attack extends the previous work of Carlini and Wagner (2018) to construct effective imperceptible audio adversarial examples.
