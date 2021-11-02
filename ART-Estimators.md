@@ -13,24 +13,30 @@
 
 # 2. Object Detection
 
-* PyTorch Faster-RCNN
+* PyTorch: general object detection estimator
+* PyTorch: model-specific estimator for Faster-RCNN
 * TensorFlow v1 Faster-RCNN
 
-# 3. Speech Recognition
+# 3. Object Tracking
 
-* PyTorch DeepSpeech
+* PyTorch: model-specific estimator for GOTURN
+
+# 4. Speech Recognition
+
+* PyTorch DeepSpeech v2 and v3
+* PyTorch Espresso ASR
 * TensorFlow Lingvo ASR
 
-# 4. Certification
+# 5. Certification
 
 * PyTorch Randomized Smoothing
 * TensorFlow v2 Randomized Smoothing
 * Keras Neural Cleanse
 
-# 5. Encoding
+# 6. Encoding
 
 TensorFlow v1 Encoder (GAN)
 
-# 6 Generation
+# 7 Generation
 
 TensorFlow v1 Generator (GAN)
