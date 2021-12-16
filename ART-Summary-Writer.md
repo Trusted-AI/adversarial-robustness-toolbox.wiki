@@ -20,18 +20,18 @@
 
  - #### Silent Success (I<sub>1</sub>)
 
-Tracks if adversarial example switches back to benign.
+_Tracks if adversarial example switches back to benign._
 
  - #### Break-point Angle (I<sub>2</sub>)
 
-Quantifies attack convergence.
+_Quantifies attack convergence._
 
  - #### Increasing Loss (I<sub>3</sub>)
 
-Quantifies attack convergence rate.
+_Quantifies attack convergence rate._
 
  - #### Zero Gradients (I<sub>4</sub>)
 
-Checks quality of loss gradients.
+_Checks quality of loss gradients._
 
 # Custom Summary Writer
