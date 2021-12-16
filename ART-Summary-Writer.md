@@ -16,7 +16,7 @@
 ### 2. Norms of gradients per mini-batch
 ### 3. Adversarial Patch and Texture
 
-### 4. Indicators of Attack Failure per sample (Pintor et al., 2021)
+### 4. Indicators of Attack Failure per sample ([Pintor et al., 2021](https://arxiv.org/abs/2106.09947))
 
  - #### Silent Success (I<sub>1</sub>)
 
