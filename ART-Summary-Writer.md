@@ -4,9 +4,9 @@
 
 ## Attacks supporting Summary Writer
 
-- art.attacks.evasion.ProjectedGradientDescent*
-- art.attacks.evasion.AdversarialPatch*
-- art.attacks.evasion.AdversrialTexture*
+- `art.attacks.evasion.ProjectedGradientDescent*`
+- `art.attacks.evasion.AdversarialPatch*`
+- `art.attacks.evasion.AdversrialTexture*`
 
 ## Default Metrics (so far)
 
