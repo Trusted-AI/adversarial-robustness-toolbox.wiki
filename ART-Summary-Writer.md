@@ -52,7 +52,7 @@ _Checks quality of loss gradients._
 
 # Custom Summary Writer
 
-Users can create custom summary writers to collect custom metrics by implementing metrics in method `update`:
+Users can create custom summary writers to collect custom metrics by implementing `art.summary_writer.SummaryWriter` and adding custom metrics in method `update`:
 
 ```python
 def update(self, batch_id, global_step, grad=None, patch=None, estimator=None, x=None, y=None, **kwargs):
