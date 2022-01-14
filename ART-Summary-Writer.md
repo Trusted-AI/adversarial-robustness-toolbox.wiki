@@ -44,11 +44,11 @@ _Checks quality of loss gradients._
 
 ## TensorBoard Analysis of Scalar Values
 
-![](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/development_maintenance_190/docs/images/summary_writer_scalar.png)
+![](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/docs/images/summary_writer_scalar.png)
 
 ## TensorBoard Analysis of Adversarial Patches
 
-![](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/development_maintenance_190/docs/images/summary_writer_patch.png)
+![](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/docs/images/summary_writer_patch.png)
 
 # Custom Summary Writer
 
