@@ -8,7 +8,7 @@ Fix any conflicts, update docs in `docs` folder and `README.md`, etc., then comm
 
 2. Make sure `CHANGELOG.md` is updated with the upcoming version number, and has entries for all fixes. Try to reference closed issues.
 
-3. Bump the version number in `art/__init__.py`, `README.md` and `docs/conf.py`. These changes should be in an independent commit.
+3. Bump the version number in `art/__init__.py`, `README.md`, `.github/workflows/dockerhub.yml` and `docs/conf.py`. These changes should be in an independent commit.
 
 4. Tag the new version number. If new version is, say, `1.0.0` and the latest commit is the version number bump, this means:
 ```
