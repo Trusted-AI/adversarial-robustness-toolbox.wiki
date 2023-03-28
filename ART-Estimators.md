@@ -15,7 +15,8 @@
 
 * PyTorch: general object detection estimator
 * PyTorch: model-specific estimator for Faster-RCNN
-* TensorFlow v1 Faster-RCNN
+* PyTorch: model-specific estimator for YOLOv3 and YOLOv5
+* TensorFlow v1 and v2 Faster-RCNN
 
 # 3. Object Tracking
 
@@ -35,8 +36,14 @@
 
 # 6. Encoding
 
-TensorFlow v1 Encoder (GAN)
+* TensorFlow v1 Encoder (GAN)
 
-# 7 Generation
+# 7. Generation
 
-TensorFlow v1 Generator (GAN)
+* TensorFlow v1 Generator (GAN)
+
+# 8. Regression
+* Black-Box
+* Keras
+* PyTorch
+* Scikit-learn
