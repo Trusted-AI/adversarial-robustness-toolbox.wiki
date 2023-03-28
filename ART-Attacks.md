@@ -113,6 +113,13 @@ The attack descriptions include a link to the original publication and tags desc
 * **Clean-Label Backdoor Attack** ([Turner et al., 2018](https://people.csail.mit.edu/madry/lab/cleanlabel.pdf))
 * **Poisoning Attack on Support Vector Machines (SVM)** ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
 * **Bullseye Polytope** ([Aghakhani et al., 2020](https://arxiv.org/abs/2005.00191))
+* **Gradient Matching / Witches' Brew Attack** ([Geiping et al., 2020](https://arxiv.org/abs/2009.02276))
+* **Sleeper Agent Attack** ([Souri et al., 2021](https://arxiv.org/abs/2106.08970))
+* **BadDet Attacks** ([Chan et al., 2022](https://arxiv.org/abs/2205.14497))
+  * BadDet Object Generation Attack (OGA)
+  * BadDet Regional Misclassification Attack (RMA)
+  * BadDet Global Misclassification Attack (GMA)
+  * BadDet Object Disappearance Attack (ODA)
 
 # 3. Extraction Attacks
 * **Functionally Equivalent Extraction** ([Jagielski et al., 2019](https://arxiv.org/abs/1909.01838))
