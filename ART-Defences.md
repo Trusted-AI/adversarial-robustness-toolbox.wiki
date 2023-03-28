@@ -21,6 +21,15 @@
 * JPEG Compression ([Dziugaite et al., 2016](https://arxiv.org/abs/1608.00853))
 * Label Smoothing ([Warde-Farley and Goodfellow, 2016](https://pdfs.semanticscholar.org/b5ec/486044c6218dd41b17d8bba502b32a12b91a.pdf))
 * Virtual adversarial training ([Miyato et al., 2015](https://arxiv.org/abs/1507.00677))
+* Cutout ([DeVries et al., 2017](https://arxiv.org/abs/1708.04552))
+  * Cutout PyTorch
+  * Cutout TensorFlow v2
+* Mixup ([Zhang et al., 2017](https://arxiv.org/abs/1710.09412))
+  * Mixup PyTorch
+  * Mixup TensorFlow v2
+* CutMix ([Yun et al., 2019](https://arxiv.org/abs/1905.04899))
+  * CutMix PyTorch
+  * CutMix TensorFlow v2
 ​
 # 2. Postprocessor
 * Reverse Sigmoid ([Lee et al., 2018](https://arxiv.org/abs/1806.00054))
@@ -33,7 +42,10 @@
 * General Adversarial Training ([Szegedy et al., 2013](http://arxiv.org/abs/1312.6199))
 * Madry's Protocol ([Madry et al., 2017](https://arxiv.org/abs/1706.06083))
 * Fast Is Better Than Free ([Wong et al., 2020](https://arxiv.org/abs/2001.03994))
-​
+​* Certified Adversarial Training ([Mirman et al., 2018](http://proceedings.mlr.press/v80/mirman18b/mirman18b.pdf))
+* Interval Bound Propagation ([Gowal et al., 2018](https://arxiv.org/abs/1810.12715))
+* DP-InstaHide ([Borgnia et al., 2021](https://arxiv.org/abs/2103.02079))
+
 # 4. Transformer
 ​
 ## 4.1 Evasion
