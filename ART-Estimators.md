@@ -1,4 +1,5 @@
 # 1. Classification
+
 * Black-Box
 * CatBoost
 * Ensemble
@@ -10,6 +11,7 @@
 * scikit-learn
 * TensorFlow v1 and v2
 * XGBoost
+* Deep Partition Ensemble (DPA)
 
 # 2. Object Detection
 
@@ -32,7 +34,10 @@
 
 * PyTorch Randomized Smoothing
 * TensorFlow v2 Randomized Smoothing
-* Keras Neural Cleanse
+* PyTorch DeRandomized Smoothing
+* TensorFlow v2 DeRandomized Smoothing
+* PyTorch DeepZ
+* PyTorch Interval Bounds
 
 # 6. Encoding
 
@@ -47,3 +52,7 @@
 * Keras
 * PyTorch
 * Scikit-learn
+
+# 9. Poison Mitigation
+
+* Keras Neural Cleanse
