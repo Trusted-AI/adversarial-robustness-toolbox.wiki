@@ -107,12 +107,14 @@ The attack descriptions include a link to the original publication and tags desc
 * **Geometric Decision-based Attack (GeoDA)** ([Rahmati et al., 2020](https://arxiv.org/abs/2003.06468))
 
 # 2. Poisoning Attacks
-* **Adversarial Backdoor Embedding** ([Tan and Shokri, 2019](https://arxiv.org/abs/1905.13409))
-* **Clean Label Feature Collision Attack** ([Shafahi, Huang et. al., 2018](https://arxiv.org/abs/1804.00792))
+* **Poisoning Attack on Support Vector Machines (SVM)** ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
 * **Backdoor Attack** ([Gu et. al., 2017](https://arxiv.org/abs/1708.06733))
 * **Clean-Label Backdoor Attack** ([Turner et al., 2018](https://people.csail.mit.edu/madry/lab/cleanlabel.pdf))
-* **Poisoning Attack on Support Vector Machines (SVM)** ([Biggio et al., 2013](https://arxiv.org/abs/1206.6389))
+* **Adversarial Embedding Backdoor Attack** ([Tan and Shokri, 2019](https://arxiv.org/abs/1905.13409))
+* **Hidden Trigger Backdoor Attack** ([Saha et al., 2019](https://arxiv.org/abs/1910.00033))
 * **Bullseye Polytope** ([Aghakhani et al., 2020](https://arxiv.org/abs/2005.00191))
+* **Backdoor Attack on Deep Generative Models (DGM)** ([Rawat et al. 2021](https://arxiv.org/abs/2108.01644))
+* **Clean Label Feature Collision Attack** ([Shafahi et. al., 2018](https://arxiv.org/abs/1804.00792))
 * **Gradient Matching / Witches' Brew Attack** ([Geiping et al., 2020](https://arxiv.org/abs/2009.02276))
 * **Sleeper Agent Attack** ([Souri et al., 2021](https://arxiv.org/abs/2106.08970))
 * **BadDet Attacks** ([Chan et al., 2022](https://arxiv.org/abs/2205.14497))
