@@ -46,7 +46,7 @@ repository=https://upload.pypi.org/legacy/
 username=<username>
 password=<password>
 
-[pypitest]
+[testpypi]
 repository=https://test.pypi.org/legacy/
 username=<username>
 password=<password>
@@ -57,7 +57,7 @@ The previous file assumes you have already created accounts on both PyPI and PyP
 
 Packages uploaded to PyPI can't be modified, so it's good practice to upload to the test instance of PyPI first:
 ```
-twine upload dist/*1.0.0* -r pypitest 
+twine upload dist/*1.0.0* -r testpypi 
 ```
 If the upload is successful, you can now find the new version of the package on (https://test.pypi.org/).
 
